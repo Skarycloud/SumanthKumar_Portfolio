@@ -597,6 +597,66 @@
     }; // end ssPortraitCycle
 
 
+   /* About portrait: background music with the hover effect
+    * muted by default; once turned on it plays while the pointer is over
+    * the portrait (mouse) or while the portrait is on screen (touch),
+    * fading in and out. The file starts 7 s into the track and loops.
+    * -------------------------------------------------- */
+    const ssPortraitSound = function() {
+
+        const fig = document.querySelector('[data-portrait-cycle]');
+        const btn = fig && fig.querySelector('[data-portrait-sound]');
+        if (!btn) return;
+
+        const SRC = 'assets/audio/portrait-music.mp3', VOL = .55, FADE = 400;
+        const mouse = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+        let audio = null, on = false, active = false, raf = 0;
+
+        const fadeTo = function(target, done) {
+            cancelAnimationFrame(raf);
+            const from = audio.volume, t0 = performance.now();
+            const tick = function(now) {
+                const k = Math.max(0, Math.min(1, (now - t0) / FADE));
+                audio.volume = Math.max(0, Math.min(1, from + (target - from) * k));
+                if (k < 1) raf = requestAnimationFrame(tick); else if (done) done();
+            };
+            raf = requestAnimationFrame(tick);
+        };
+        const play = function() {
+            if (!audio) { audio = new Audio(SRC); audio.loop = true; audio.volume = 0; }
+            if (audio.paused) { audio.currentTime = 0; audio.volume = 0; audio.play().catch(function() {}); }
+            fadeTo(VOL);
+        };
+        const pause = function() {
+            if (!audio || audio.paused) return;
+            fadeTo(0, function() { audio.pause(); });
+        };
+        const sync = function() { if (on && active && !document.hidden) play(); else pause(); };
+
+        btn.addEventListener('click', function() {
+            on = !on;
+            const label = on ? 'Turn music off' : 'Turn music on';
+            btn.setAttribute('aria-pressed', String(on)); btn.setAttribute('aria-label', label); btn.title = label;
+            if (on && mouse) active = true;     // clicked (or keyboard-pressed) on the portrait: play now
+            sync();
+        });
+
+        if (mouse) {
+            fig.addEventListener('mouseenter', function() { active = true; sync(); });
+            fig.addEventListener('mouseleave', function() { active = document.activeElement === btn && btn.matches(':focus-visible'); sync(); });
+            btn.addEventListener('blur', function() { if (!fig.matches(':hover')) { active = false; sync(); } });
+        } else if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(entries) {
+                entries.forEach(function(e) { active = e.isIntersecting; sync(); });
+            }, { threshold: .2 }).observe(fig);
+        } else {
+            active = true;
+        }
+        document.addEventListener('visibilitychange', sync);
+
+    }; // end ssPortraitSound
+
+
    /* Footer year
     * -------------------------------------------------- */
     const ssYear = function() {
@@ -618,6 +678,7 @@
         ssCopy();
         ssHowIBuild();
         ssPortraitCycle();
+        ssPortraitSound();
     })();
 
 })();
