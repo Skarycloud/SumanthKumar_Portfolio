@@ -361,21 +361,79 @@
     }; // end ssModal
 
 
-   /* Tech marquee - duplicate the set for a seamless loop
+   /* Tech stack: pick a layer, the stack opens at that plate.
+    * Cycles on its own while in view until someone picks one.
     * -------------------------------------------------- */
-    const ssMarquee = function() {
+    const ssStack = function() {
 
-        const track = document.querySelector('.tech-carousel__wrapper');
-        if (!track || track.dataset.cloned) return;
+        const root = document.querySelector('[data-tsx]');
+        if (!root) return;
 
-        Array.prototype.slice.call(track.children).forEach(function(slide) {
-            const clone = slide.cloneNode(true);
-            clone.setAttribute('aria-hidden', 'true');
-            track.appendChild(clone);
-        });
-        track.dataset.cloned = 'true';
+        const rows   = Array.prototype.slice.call(root.querySelectorAll('.tsx-row'));
+        const btns   = rows.map(function(r) { return r.querySelector('.tsx-row__btn'); });
+        const plates = Array.prototype.slice.call(root.querySelectorAll('.tsx-plate'));
+        const iso    = root.querySelector('.tsx__iso');
+        const stage  = root.querySelector('.tsx__stage');
+        let active = 0, timer = 0, chosen = false, visible = false;
 
-    }; // end ssMarquee
+        const set = function(i) {
+            active = i;
+            rows.forEach(function(r, k) {
+                r.classList.toggle('is-active', k === i);
+                btns[k].setAttribute('aria-expanded', k === i ? 'true' : 'false');
+            });
+            plates.forEach(function(p, k) {
+                p.classList.toggle('is-active', k === i);
+                p.classList.toggle('is-above', k < i);
+            });
+        };
+
+        const stopCycle = function() { clearInterval(timer); timer = 0; };
+        const startCycle = function() {
+            if (timer || chosen || !visible || reduceMotion) return;
+            timer = setInterval(function() { set((active + 1) % rows.length); }, 3800);
+        };
+        const choose = function(i) { chosen = true; stopCycle(); set(i); };
+
+        btns.forEach(function(b, k) { b.addEventListener('click', function() { choose(k); }); });
+
+        // the stage is decorative for assistive tech; for a pointer it
+        // steps through the layers, top to bottom
+        stage.addEventListener('click', function() { choose((active + 1) % rows.length); });
+
+        // pause while the pointer or focus is inside, so nothing moves under the reader
+        root.addEventListener('pointerenter', stopCycle);
+        root.addEventListener('pointerleave', startCycle);
+        root.addEventListener('focusin', stopCycle);
+
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(entries) {
+                visible = entries[0].isIntersecting;
+                if (visible) startCycle(); else stopCycle();
+            }, { threshold: 0.35 }).observe(root);
+        }
+
+        // a slight tilt toward the pointer
+        if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+            let raf = 0, nx = 0, ny = 0;
+            stage.addEventListener('pointermove', function(e) {
+                const r = stage.getBoundingClientRect();
+                nx = (e.clientX - r.left) / r.width - 0.5;
+                ny = (e.clientY - r.top) / r.height - 0.5;
+                if (raf) return;
+                raf = requestAnimationFrame(function() {
+                    raf = 0;
+                    iso.style.setProperty('--rz', (-45 + nx * 10).toFixed(2) + 'deg');
+                    iso.style.setProperty('--rx', (58 - ny * 8).toFixed(2) + 'deg');
+                });
+            });
+            stage.addEventListener('pointerleave', function() {
+                iso.style.removeProperty('--rz');
+                iso.style.removeProperty('--rx');
+            });
+        }
+
+    }; // end ssStack
 
 
    /* How I build (about section)
@@ -711,7 +769,7 @@
         ssFilters();
         ssSpotlight();
         ssModal();
-        ssMarquee();
+        ssStack();
         ssYear();
         ssFooter();
         ssCopy();
