@@ -1,0 +1,26 @@
+One Click: how a product gets built (animated short, 2:30)
+For Sumanth Kumar's portfolio. Script, treatment and direction written for this film. Presenter: S2-K1, the portfolio's assistant.
+
+Characters
+  Sumanth (pixel character drawn in code from Sumanth's own portrait), S2-K1, the café owner, guests and the cat:
+  all drawn pixel by pixel in code for this film (src/chars.js). The monitor reflection uses a 64 px copy of Sumanth's portrait.
+
+Voice
+  ElevenLabs text to speech, model eleven_v4, voice "Meenakshi – Warm, Expressive Storyteller",
+  generated through the ElevenLabs connector under the account holder's ElevenLabs plan and terms.
+
+Music
+  Original score written for this film (tools/score.py).
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
+  Plucked strings, kalimba and chiptune voices synthesised in code.
+
+Sound effects and ambience
+  Synthesised in code for this film (no third-party recordings).
+
+Fonts (SIL Open Font License 1.1; texts in fonts/)
+  Cinzel (Natanael Gama), Cormorant Garamond (Christian Thalmann, Catharsis Fonts).
+
+Tools
+  three.js (MIT). Pictures, score and mix made in code with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar),
+  MIT and CC BY-NC 4.0; its pixel, kit, effects and post-processing modules are used in src/ (px.js, kit.js, fx.js, post_ts.js).
+  Speech check with faster-whisper (MIT) and OpenAI Whisper models (MIT).

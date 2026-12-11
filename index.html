@@ -164,282 +164,32 @@
 
                 <div class="row about-info wide" data-animate-block>
 
+                    <div class="column lg-12 about-info__head">
+                        <h2 class="text-pretitle with-line" data-animate-el>
+                            About
+                        </h2>
+                    </div>
+
                     <div class="column lg-6 md-12 about-info__pic-block">
-                        <!-- The Build Loop: three scenes, a mobile app, a website and an AI automation -->
-                        <div class="bls" data-animate-el>
-                            <div class="bls__switch" role="tablist" aria-label="Choose a build story">
-                                <button type="button" role="tab" data-scene="mobile" aria-selected="true"><i></i>Mobile app</button>
-                                <button type="button" role="tab" data-scene="site" aria-selected="false"><i></i>Website</button>
-                                <button type="button" role="tab" data-scene="web" aria-selected="false"><i></i>AI automation</button>
-                            </div>
-                        <!-- The Build Loop: Figma → React Native → APIs → Google Play -->
-                        <div class="bl" data-step="1" data-scene-id="mobile">
-                            <p class="bl__sr">An animation of how Sumanth works: designing an app in Figma, building it in React Native, connecting APIs and tests, then publishing it on Google Play.</p>
-
-                            <div class="bl__stage" aria-hidden="true">
-                                <div class="bl__glow"></div>
-                                <div class="bl__scene">
-
-                                    <div class="bl__me">
-                                        <img src="images/about-photo-600.webp" alt="" width="600" height="821" loading="lazy" decoding="async">
-                                        <span><b>Sumanth Kumar</b><small><i></i>Full-stack &amp; AI product builder</small></span>
-                                    </div>
-
-                                    <!-- connector phone → API (step 3) -->
-                                    <svg class="bl__wire" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50 C 40 50, 60 20, 100 20"/></svg>
-
-                                    <div class="bl__phone">
-                                        <div class="bl__screen">
-                                            <div class="ui ui--status" style="--i:0"><b>9:41</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M3 17h2.5v3H3zM8 14h2.5v6H8zM13 11h2.5v9H13zM18 7h2.5v13H18z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5a12 12 0 0 1 17 0M6.5 12.8a7.6 7.6 0 0 1 11 0M9.6 16a3.2 3.2 0 0 1 4.8 0"/><circle class="fill" cx="12" cy="19" r="1"/></svg><svg viewBox="0 0 30 24" aria-hidden="true"><rect x="2" y="6.5" width="23" height="11" rx="3"/><rect class="fill" x="4.3" y="8.8" width="15" height="6.4" rx="1.5"/><path d="M27.5 10v4"/></svg></span></div>
-                                            <div class="ui ui--top" style="--i:1"><span class="ui-hello"><small>Good morning</small><b>Discover</b></span><span class="ui-acts"><span class="ui-circ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></span><span class="ui-circ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-1 12h-11zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg><i></i></span></span></div>
-                                            <div class="ui ui--hero" style="--i:2">
-                                                <span class="ui-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg><em>New customer offer</em></span>
-                                                <b>20% Off</b>
-                                                <small>On your first order</small>
-                                                <span class="ui-dots"><i></i><i></i><i></i></span>
-                                            </div>
-                                            <div class="ui ui--sec" style="--i:3"><b>New collections</b><small>Show all</small></div>
-                                            <div class="ui ui--cards" style="--i:4">
-                                                <span class="ui-card c1"><span class="ui-glass"><b>Velvet Lounge</b><small>Modular seating</small></span></span>
-                                                <span class="ui-card c2"><span class="ui-glass"><b>Sage Chair</b><small>Everyday seat</small></span></span>
-                                                <span class="ui-card c3"></span>
-                                            </div>
-                                            <div class="ui ui--cta" style="--i:5"><span class="ui-cta-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-1 12h-11zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><b>Shop collection</b></div>
-                                            <i class="ui-home"></i>
-
-                                            <div class="bl__select"><i></i><i></i><i></i><i></i></div>
-                                            <div class="bl__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
-                                            <div class="bl__toast"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg>Published on Google Play</div>
-                                        </div>
-                                    </div>
-
-                                    <div class="bl__layers">
-                                        <div class="bl__win"><i></i><i></i><i></i><span>Layers</span></div>
-                                        <ul>
-                                            <li><em>#</em>Home · Mobile</li>
-                                            <li class="l-sub">Header</li>
-                                            <li class="l-sub l-hero">Hero / Offer</li>
-                                            <li class="l-sub">Section title</li>
-                                            <li class="l-sub l-chips">Collection cards</li>
-                                            <li class="l-sub l-row">CTA pill</li>
-                                        </ul>
-                                        <div class="bl__props"><span>W <b>342</b></span><span>H <b>212</b></span><span>Radius <b>28</b></span><span>Auto layout <b>↓ 12</b></span></div>
-                                    </div>
-
-                                    <div class="bl__code">
-                                        <div class="bl__win"><i></i><i></i><i></i><span>HomeScreen.tsx</span></div>
-<pre><span class="ln" style="--n:1;--c:41"><b class="k">import</b> { <b class="t">FlatList</b> } <b class="k">from</b> <b class="s">'react-native'</b>;</span>
-<span class="ln" style="--n:2;--c:32"><b class="k">export default function</b> <b class="f">Home</b>() {</span>
-<span class="ln" style="--n:3;--c:32">  <b class="k">const</b> { data } = <b class="f">useOffers</b>();</span>
-<span class="ln" style="--n:4;--c:10">  <b class="k">return</b> (</span>
-<span class="ln" style="--n:5;--c:37">    &lt;<b class="t">Screen</b> <b class="a">title</b>=<b class="s">"New collections"</b>&gt;</span>
-<span class="ln" style="--n:6;--c:22">      &lt;<b class="t">OfferCard</b> <b class="a">live</b> /&gt;</span>
-<span class="ln" style="--n:7;--c:31">      &lt;<b class="t">FlatList</b> <b class="a">data</b>={data} /&gt;</span>
-<span class="ln" style="--n:8;--c:13">    &lt;/<b class="t">Screen</b>&gt;</span>
-<span class="ln" style="--n:9;--c:4">  );</span>
-<span class="ln" style="--n:10;--c:1">}</span></pre>
-                                    </div>
-
-                                    <div class="bl__api">
-                                        <div class="bl__node"><span class="bl__pulse"></span><b>REST API</b><small>GET /offers <em>200</em></small></div>
-                                        <ul class="bl__checks">
-                                            <li style="--i:0">API connected</li>
-                                            <li style="--i:1">Tests passing</li>
-                                            <li style="--i:2">Android release build</li>
-                                        </ul>
-                                    </div>
-
-                                    <div class="bl__ship">
-                                        <div class="bl__play">
-                                            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="gp" d="M4.2 2.6 13.6 12l-9.4 9.4c-.3-.2-.5-.6-.5-1V3.6c0-.4.2-.8.5-1zM14.6 13l2.5 2.5-10.4 5.9zM14.6 11 6.7 2.6l10.4 5.9zM18.2 9.1l2.6 1.5c.8.5.8 1.6 0 2.1l-2.6 1.5-2.6-2.6z"/></svg>
-                                            <span><small>Now available on</small><b>Google Play</b></span>
-                                        </div>
-                                        <ul class="bl__checks bl__checks--ship">
-                                            <li style="--i:0">Signed &amp; published</li>
-                                            <li style="--i:1">Live for real users</li>
-                                        </ul>
-                                    </div>
-
-                                </div>
-                            </div>
-
-                            <div class="bl__steps" role="tablist" aria-label="How Sumanth builds a product">
-                                <button type="button" role="tab" data-go="1" aria-selected="true"><em>01</em><b>Design</b><small>Figma</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="2" aria-selected="false"><em>02</em><b>Build</b><small>React Native</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="3" aria-selected="false"><em>03</em><b>Integrate</b><small>APIs &amp; tests</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="4" aria-selected="false"><em>04</em><b>Ship</b><small>Google Play</small><i class="bl__bar"></i></button>
-                            </div>
-                            <p class="bl__live" aria-live="polite"></p>
-                        </div>
-
-                        <div class="bl bl--site" data-step="1" data-scene-id="site" hidden>
-                            <p class="bl__sr">An animation of Sumanth building a website: designing the layout, building it in Next.js, optimising it to perfect Lighthouse scores on desktop and mobile, then launching it.</p>
-
-                            <div class="bl__stage" aria-hidden="true">
-                                <div class="bl__glow"></div>
-                                <div class="bl__scene">
-
-                                    <div class="bl__me">
-                                        <img src="images/about-photo-600.webp" alt="" width="600" height="821" loading="lazy" decoding="async">
-                                        <span><b>Sumanth Kumar</b><small><i></i>Full-stack &amp; AI product builder</small></span>
-                                    </div>
-
-                                    <div class="wf ws">
-                                        <div class="wf__bar"><i></i><i></i><i></i><span class="ws__url"><em class="u-dev">localhost:3000</em><em class="u-live"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>forma.studio</em></span><em class="wf__state"><i></i><b class="wf__draft">Preview</b><b class="wf__active">Live</b></em></div>
-                                        <div class="wf__body ws__page">
-                                            <div class="ws__blk ws__nav" style="--i:0"><b class="ws__logo">Forma</b><span class="ws__links"><i>Shop</i><i>Studio</i><i>Journal</i></span><span class="ws__btn ws__btn--sm">Cart</span></div>
-                                            <div class="ws__blk ws__copy" style="--i:1"><small>New season · 2026</small><b>Design that<br>feels like home.</b><p>Sculptural seating, made to order.</p><span class="ws__ctas"><span class="ws__btn">Shop now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="ws__btn ws__btn--ghost">Lookbook</span></span></div>
-                                            <div class="ws__blk ws__img" style="--i:2"></div>
-                                            <div class="ws__blk ws__grid" style="--i:3"><span class="g1"></span><span class="g2"></span><span class="g3"></span></div>
-                                            <div class="bl__select ws__select"><i></i><i></i><i></i><i></i></div>
-                                            <div class="bl__cursor ws__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
-                                        </div>
-                                    </div>
-
-                                    <div class="ws__card ws__code">
-                                        <div class="bl__win"><i></i><i></i><i></i><span>app/page.tsx</span></div>
-<pre><span class="ln" style="--n:1;--c:33"><b class="k">export default function</b> <b class="f">Home</b>() {</span>
-<span class="ln" style="--n:2;--c:10">  <b class="k">return</b> (</span>
-<span class="ln" style="--n:3;--c:12">    &lt;<b class="t">main</b>&gt;</span>
-<span class="ln" style="--n:4;--c:33">      &lt;<b class="t">Hero</b> <b class="a">title</b>=<b class="s">"Design that…"</b> /&gt;</span>
-<span class="ln" style="--n:5;--c:31">      &lt;<b class="t">Products</b> <b class="a">items</b>={items} /&gt;</span>
-<span class="ln" style="--n:6;--c:13">    &lt;/<b class="t">main</b>&gt;</span>
-<span class="ln" style="--n:7;--c:4">  );</span>
-<span class="ln" style="--n:8;--c:1">}</span></pre>
-                                    </div>
-
-                                    <div class="ws__card ws__lh">
-                                        <small>Lighthouse</small>
-                                        <div class="ws__gauges"><span class="ws__g"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>Performance</small></span><span class="ws__g"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>Accessibility</small></span><span class="ws__g"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>Best practices</small></span><span class="ws__g"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>SEO</small></span></div>
-                                    </div>
-
-                                    <div class="ws__phone">
-                                        <div class="ws__pscreen"><i class="pn"></i><b>Design that feels like home.</b><i class="pi"></i><i class="pb"></i><span><i></i><i></i></span></div>
-                                    </div>
-
-                                    <div class="ws__card ws__deploy">
-                                        <span class="ws__tri"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 4 21 20H3z"/></svg></span>
-                                        <span><b>Deployed</b><small>forma.studio · Ready in 41s</small></span>
-                                        <span class="ws__ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg></span>
-                                    </div>
-
-                                    <div class="ws__card ws__visits">
-                                        <span><small>Visitors · 7 days</small><b>2,418</b></span>
-                                        <div class="wf__spark"><i style="--h:.3"></i><i style="--h:.45"></i><i style="--h:.4"></i><i style="--h:.62"></i><i style="--h:.55"></i><i style="--h:.78"></i><i style="--h:1"></i></div>
-                                    </div>
-
-                                </div>
-                            </div>
-
-                            <div class="bl__steps" role="tablist" aria-label="How Sumanth builds a website">
-                                <button type="button" role="tab" data-go="1" aria-selected="true"><em>01</em><b>Design</b><small>Layout</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="2" aria-selected="false"><em>02</em><b>Build</b><small>Next.js</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="3" aria-selected="false"><em>03</em><b>Optimize</b><small>Lighthouse</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="4" aria-selected="false"><em>04</em><b>Launch</b><small>Live domain</small><i class="bl__bar"></i></button>
-                            </div>
-                            <p class="bl__live" aria-live="polite"></p>
-                        </div>
-
-                        <div class="bl bl--web" data-step="1" data-scene-id="web" hidden>
-                            <p class="bl__sr">An animation of Sumanth building an AI automation in a web app: laying out a workflow, writing the AI agent's prompt, running it on a new lead, then taking it live.</p>
-
-                            <div class="bl__stage" aria-hidden="true">
-                                <div class="bl__glow"></div>
-                                <div class="bl__scene">
-
-                                    <div class="bl__me">
-                                        <img src="images/about-photo-600.webp" alt="" width="600" height="821" loading="lazy" decoding="async">
-                                        <span><b>Sumanth Kumar</b><small><i></i>Full-stack &amp; AI product builder</small></span>
-                                    </div>
-
-                                    <div class="wf">
-                                        <div class="wf__bar"><i></i><i></i><i></i><span>flows.app / lead-router</span><em class="wf__state"><i></i><b class="wf__draft">Draft</b><b class="wf__active">Active</b></em></div>
-                                        <div class="wf__body">
-                                            <div class="wf__side"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="6" height="5" rx="1.2"/><rect x="14.5" y="15" width="6" height="5" rx="1.2"/><path d="M9.5 6.5h3a2 2 0 0 1 2 2v6.5"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 2"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M6 18l1.6-1.6M16.4 7.6 18 6"/></svg></div>
-                                            <div class="wf__canvas">
-                                                <div class="wf__tb"><span class="wf__crumb">Workflows <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><b>Lead router</b></span><em>v3</em><span class="wf__saved">Saved</span><span class="wf__run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Test run</span></div>
-                                                <span class="wf__lbl l1">Trigger</span><span class="wf__lbl l2">AI</span><span class="wf__lbl l3">Actions</span>
-                                                <div class="wf__zoom"><i>−</i><b>100%</b><i>+</i></div>
-                                                <svg class="wf__wires" viewBox="0 0 508 324" preserveAspectRatio="none">
-                                                    <path class="w w0" d="M146 177 H186"/>
-                                                    <path class="w w1" d="M330 177 C 346 177, 346 81, 362 81"/>
-                                                    <path class="w w2" d="M330 177 H362"/>
-                                                    <path class="w w3" d="M330 177 C 346 177, 346 273, 362 273"/>
-                                                </svg>
-                                                <i class="wf__pkt p0"></i><i class="wf__pkt p1"></i><i class="wf__pkt p2"></i><i class="wf__pkt p3"></i>
-
-                                                <div class="wf__node n-trig" style="--i:0"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7a3.5 3.5 0 1 1 5.8 2.6L12 15M6.2 13.5a3.5 3.5 0 1 0 4.6 5.1H17M17.6 18.6a3.5 3.5 0 1 0-2.6-6"/></svg></span><span><b>New lead</b><small>Webhook</small></span><i class="wf__ok"></i></div>
-                                                <div class="wf__node n-agent" style="--i:1"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg></span><span><b>AI Agent</b><small class="a-idle">Qualify &amp; draft reply</small><small class="a-think">Thinking<em>…</em></small><small class="a-done">Score 86 · Demo</small></span><i class="wf__ok"></i></div>
-                                                <div class="wf__node n-crm" style="--i:2"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.9-3 3-4.6 5.5-4.6s4.6 1.6 5.5 4.6M16 5.2a3 3 0 0 1 0 5.6M18.5 14.8c1 .8 1.7 2.2 2 4.2"/></svg></span><span><b>CRM</b><small>Create contact</small></span><i class="wf__ok"></i></div>
-                                                <div class="wf__node n-slack" style="--i:3"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 7 20M17 4l-2 16M4.5 9h16M3.5 15h16"/></svg></span><span><b>Slack</b><small>#sales</small></span><i class="wf__ok"></i></div>
-                                                <div class="wf__node n-mail" style="--i:4"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><b>Email</b><small>Send reply</small></span><i class="wf__ok"></i></div>
-
-                                                <div class="wf__inspect">
-                                                    <div class="wf__ih"><span class="wf__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg></span><b>AI Agent</b></div>
-                                                    <label>Model</label>
-                                                    <div class="wf__field">LLM · temperature 0.2</div>
-                                                    <label>Instructions</label>
-                                                    <div class="wf__field wf__prompt"><span class="tl" style="--n:1;--c:30">Score this lead from 0 to 100,</span><span class="tl" style="--n:2;--c:28">detect the intent, and draft</span><span class="tl" style="--n:3;--c:27">a short, friendly reply.</span></div>
-                                                    <label>Tools</label>
-                                                    <div class="wf__tools"><span>CRM</span><span>Slack</span><span>Email</span></div>
-                                                </div>
-                                            </div>
-                                            <div class="bl__cursor wf__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
-                                        </div>
-                                    </div>
-
-                                    <div class="wf__log">
-                                        <div class="bl__win"><i></i><i></i><i></i><span>Run log · test</span></div>
-                                        <ul class="bl__checks">
-                                            <li style="--i:0">Lead received · priya@northwind.co</li>
-                                            <li style="--i:1">Agent scored 86 · demo request</li>
-                                            <li style="--i:2">Contact created in CRM</li>
-                                            <li style="--i:3">#sales notified · reply sent</li>
-                                        </ul>
-                                    </div>
-
-                                    <div class="wf__reply">
-                                        <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg>Drafted reply</small>
-                                        <p><span class="tl" style="--n:1;--c:24">Hi Priya, thanks for</span><span class="tl" style="--n:2;--c:25">reaching out! Here are two</span><span class="tl" style="--n:3;--c:24">times for a quick demo…</span></p>
-                                    </div>
-
-                                    <div class="wf__stats">
-                                        <div class="wf__kpis">
-                                            <span><small>Runs today</small><b>1,284</b></span>
-                                            <span><small>Avg time</small><b>1.8s</b></span>
-                                            <span><small>Success</small><b>99.2%</b></span>
-                                        </div>
-                                        <div class="wf__spark"><i style="--h:.35"></i><i style="--h:.5"></i><i style="--h:.42"></i><i style="--h:.66"></i><i style="--h:.58"></i><i style="--h:.8"></i><i style="--h:.72"></i><i style="--h:.9"></i><i style="--h:.84"></i><i style="--h:1"></i></div>
-                                    </div>
-
-                                </div>
-                            </div>
-
-                            <div class="bl__steps" role="tablist" aria-label="How Sumanth builds an AI automation">
-                                <button type="button" role="tab" data-go="1" aria-selected="true"><em>01</em><b>Design</b><small>Workflow</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="2" aria-selected="false"><em>02</em><b>Prompt</b><small>AI agent</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="3" aria-selected="false"><em>03</em><b>Run</b><small>Test a lead</small><i class="bl__bar"></i></button>
-                                <button type="button" role="tab" data-go="4" aria-selected="false"><em>04</em><b>Live</b><small>Production</small><i class="bl__bar"></i></button>
-                            </div>
-                            <p class="bl__live" aria-live="polite"></p>
-                        </div>
-                        </div>
+                        <figure class="about-portrait" data-animate-el data-portrait-cycle>
+                            <img src="images/about-portrait.webp" srcset="images/about-portrait-500.webp 500w, images/about-portrait.webp 900w" sizes="(max-width: 1200px) 92vw, 46vw" alt="Pixel-art portrait of Sumanth Kumar" width="900" height="900" loading="lazy" decoding="async">
+                            <img class="about-portrait__frame" src="images/about-portrait-2.webp" srcset="images/about-portrait-2-500.webp 500w, images/about-portrait-2.webp 900w" sizes="(max-width: 1200px) 92vw, 46vw" alt="" aria-hidden="true" width="900" height="900" loading="lazy" decoding="async">
+                            <img class="about-portrait__frame" src="images/about-portrait-3.webp" srcset="images/about-portrait-3-500.webp 500w, images/about-portrait-3.webp 900w" sizes="(max-width: 1200px) 92vw, 46vw" alt="" aria-hidden="true" width="900" height="900" loading="lazy" decoding="async">
+                            <img class="about-portrait__frame" src="images/about-portrait-4.webp" srcset="images/about-portrait-4-500.webp 500w, images/about-portrait-4.webp 900w" sizes="(max-width: 1200px) 92vw, 46vw" alt="" aria-hidden="true" width="900" height="900" loading="lazy" decoding="async">
+                        </figure>
                     </div>
 
                     <div class="column lg-6 md-12">
                         <div class="about-info__text" >
 
-                            <h2 class="text-pretitle with-line" data-animate-el>
-                                About
-                            </h2>
-                            <p class="attention-getter" data-animate-el>
-                                I design and build real products for web and mobile, from the Figma file to the Play Store listing.
+                            <p class="attention-getter about-lead" data-animate-el>
+                                I'm a developer, designer, and entrepreneur who enjoys turning ideas into meaningful digital products.
                             </p>
 
                             <div class="about-bio" data-animate-el>
-                                <p>By day I'm at <strong>Mirchi35</strong>, where I've shipped two Android apps (React Native + Expo) to Google Play and worked on the company website. I take the UI/UX, the frontend, the API integration and the testing.</p>
-                                <p>Outside of that, I take on freelance product and design work, I'm building <strong>eMenu</strong> (a SaaS I founded), and I co-founded <strong>Auralion Labs</strong>, a product studio whose website I designed and built.</p>
-                                <p>Lately I spend a lot of time on AI: agentic workflows, AI-powered features, and using AI to prototype fast.</p>
+                                <p>I'm the founder of <strong>eMenu</strong>, a SaaS platform, and co-founder of <strong>Auralion Labs</strong>, a product studio.</p>
+                                <p>I work across web, mobile, UI/UX, and AI, with a growing interest in AI agents, automation, and building intelligent digital experiences.</p>
+                                <p>Always curious, always experimenting, always building.</p>
                             </div>
 
                             <ul class="about-bring" data-animate-el>
@@ -456,17 +206,270 @@
                 </div> <!-- about-info -->
 
 
+                <div class="row about-build wide" data-animate-block>
+                    <div class="column lg-12">
+
+                        <div class="hib__head" data-animate-el>
+                            <div>
+                                <h2 class="text-pretitle with-line">How I build</h2>
+                                <p class="hib__title">From a rough idea to a product <em>people actually use.</em></p>
+                            </div>
+                            <div class="hib__switch" role="group" aria-label="Choose what to watch being built">
+                                <button type="button" data-scene="app" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span>Mobile app</span></button>
+                                <button type="button" data-scene="web" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="15" rx="2"/><path d="M2.5 8.5h19"/></svg><span>Website</span></button>
+                                <button type="button" data-scene="ai" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg><span>AI automation</span></button>
+                            </div>
+                        </div>
+
+                        <!-- How I build: three products (app, website, AI automation), the same four steps -->
+                        <div class="hib" data-scene="app" data-step="1" data-animate-el>
+                            <p class="hib__sr">An animation of Sumanth's four steps, shown for a mobile app, a website and an AI automation: a rough wireframe, a finished visual design, the screen turning into its code with tests, and finally going live with real users. Use the buttons above to pick which one to watch.</p>
+
+                            <div class="hib__body">
+
+                                <ol class="hib__steps" aria-label="Four steps, from idea to launch">
+                                    <li><button type="button" data-go="1" aria-current="step">
+                                        <span class="hib__num">01</span>
+                                        <span class="hib__txt">
+                                            <b>Sketch</b>
+                                            <span class="hib__more"><span>
+                                                <span class="hib__sc" data-sc="app"><span class="hib__plain">Map what people need and where everything goes on the screen.</span><span class="hib__tech"><i>User flows</i><i>Wireframes</i><i>Figma</i></span></span>
+                                                <span class="hib__sc" data-sc="web"><span class="hib__plain">Plan the pages and the path that turns a visitor into a buyer.</span><span class="hib__tech"><i>Sitemap</i><i>Wireframes</i><i>Figma</i></span></span>
+                                                <span class="hib__sc" data-sc="ai"><span class="hib__plain">Map the manual work the automation will take over, step by step.</span><span class="hib__tech"><i>Process map</i><i>Triggers</i><i>Edge cases</i></span></span>
+                                            </span></span>
+                                        </span>
+                                        <span class="hib__bar"><i></i></span>
+                                    </button></li>
+                                    <li><button type="button" data-go="2">
+                                        <span class="hib__num">02</span>
+                                        <span class="hib__txt">
+                                            <b>Design</b>
+                                            <span class="hib__more"><span>
+                                                <span class="hib__sc" data-sc="app"><span class="hib__plain">Give it colour, type and real photos, so it feels right the moment it opens.</span><span class="hib__tech"><i>UI/UX</i><i>Design system</i><i>Prototype</i></span></span>
+                                                <span class="hib__sc" data-sc="web"><span class="hib__plain">Craft a look that sells the brand on every screen size.</span><span class="hib__tech"><i>UI/UX</i><i>Responsive</i><i>Motion</i></span></span>
+                                                <span class="hib__sc" data-sc="ai"><span class="hib__plain">Design the agent: what it decides, what it says and which tools it can use.</span><span class="hib__tech"><i>Agent design</i><i>Prompts</i><i>Tools</i></span></span>
+                                            </span></span>
+                                        </span>
+                                        <span class="hib__bar"><i></i></span>
+                                    </button></li>
+                                    <li><button type="button" data-go="3">
+                                        <span class="hib__num">03</span>
+                                        <span class="hib__txt">
+                                            <b>Build</b>
+                                            <span class="hib__more"><span>
+                                                <span class="hib__sc" data-sc="app"><span class="hib__plain">Turn the design into a real app, wired to live data and tested.</span><span class="hib__tech"><i>React Native</i><i>Expo</i><i>REST APIs</i><i>Tests</i></span></span>
+                                                <span class="hib__sc" data-sc="web"><span class="hib__plain">Build it for real, connected to a CMS and fast by default.</span><span class="hib__tech"><i>Next.js</i><i>React</i><i>CMS</i><i>Tests</i></span></span>
+                                                <span class="hib__sc" data-sc="ai"><span class="hib__plain">Wire the agent to real tools in code, then test it on sample leads.</span><span class="hib__tech"><i>LLM</i><i>APIs</i><i>Webhooks</i><i>Evals</i></span></span>
+                                            </span></span>
+                                        </span>
+                                        <span class="hib__bar"><i></i></span>
+                                    </button></li>
+                                    <li><button type="button" data-go="4">
+                                        <span class="hib__num">04</span>
+                                        <span class="hib__txt">
+                                            <b>Launch</b>
+                                            <span class="hib__more"><span>
+                                                <span class="hib__sc" data-sc="app"><span class="hib__plain">Publish it on Google Play, then keep improving it with real users.</span><span class="hib__tech"><i>Google Play</i><i>Analytics</i><i>Updates</i></span></span>
+                                                <span class="hib__sc" data-sc="web"><span class="hib__plain">Deploy to a live domain with perfect Lighthouse scores.</span><span class="hib__tech"><i>Vercel</i><i>Lighthouse</i><i>SEO</i></span></span>
+                                                <span class="hib__sc" data-sc="ai"><span class="hib__plain">Switch it on. It works around the clock, and every run is logged.</span><span class="hib__tech"><i>Monitoring</i><i>Logs</i><i>Alerts</i></span></span>
+                                            </span></span>
+                                        </span>
+                                        <span class="hib__bar"><i></i></span>
+                                    </button></li>
+                                </ol>
+
+                                <div class="hib__stage" aria-hidden="true">
+                                    <div class="hib__grid"></div>
+                                    <div class="hib__glow"></div>
+                                    <div class="hib__numeral"><span>01</span><span>02</span><span>03</span><span>04</span></div>
+                                    <div class="hib__chip"><i></i><span class="c1">Wireframe</span><span class="c2">Visual design</span><span class="c3">Code</span><span class="c4">Live</span></div>
+
+                                    <div class="hib__dev hib__dev--app" data-sc="app">
+                                    <div class="hib__ph">
+                                    <div class="hib__scr hib__scr--app">
+                                      <div class="hb hb--status" style="--i:0"><b>9:41</b><span><i></i><i></i><i></i></span></div>
+                                      <div class="hb hb--top" style="--i:1">
+                                        <span class="sk"><i style="--w:26%"></i><i style="--w:44%"></i></span>
+                                        <span class="ap__loc"><small>Deliver to</small><b>Indiranagar <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></b></span>
+                                        <span class="ap__bag"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12h-11zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg><em>2</em></span>
+                                      </div>
+                                      <div class="hb hb--search" style="--i:2">
+                                        <span class="sk"><i style="--w:52%"></i></span>
+                                        <span class="ap__search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>Search coffee, bakes…</span><i><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></i></span>
+                                      </div>
+                                      <div class="hb hb--hero" style="--i:3">
+                                        <span class="sk"><u></u><i style="--w:30%"></i><i style="--w:52%"></i></span>
+                                        <span class="ap__hero"><img src="images/hib/app-hero.webp" alt="" width="800" height="400" loading="lazy" decoding="async"><span class="ap__tag">Today's special</span><span class="ap__hcopy"><b>Hazelnut latte</b><small>Espresso · steamed milk · hazelnut</small></span><span class="ap__buy"><em>₹180</em><i>+</i></span></span>
+                                      </div>
+                                      <div class="hb hb--sec" style="--i:4">
+                                        <span class="sk"><i style="--w:24%"></i></span>
+                                        <span class="ap__sec"><b>Popular now</b><small>See all</small></span>
+                                      </div>
+                                      <div class="hb hb--row" style="--i:5">
+                                        <span class="sk"><u></u><u></u><u></u></span>
+                                        <span class="ap__row">
+                                          <span class="ap__card"><img src="images/hib/flatwhite.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><b>Flat white</b><small>₹160</small><i>+</i></span>
+                                          <span class="ap__card"><img src="images/hib/croissant.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><b>Croissant</b><small>₹120</small><i>+</i></span>
+                                          <span class="ap__card"><img src="images/hib/matcha.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><b>Iced matcha</b><small>₹190</small><i>+</i></span>
+                                        </span>
+                                      </div>
+                                      <div class="hb hb--cta" style="--i:6">
+                                        <span class="sk"><i style="--w:40%"></i></span>
+                                        <span class="ap__cta"><span class="ap__thumbs"><img src="images/hib/flatwhite.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><img src="images/hib/croissant.webp" alt="" width="240" height="240" loading="lazy" decoding="async"></span><b>View cart · 2 items</b><em>₹280</em><span class="hib__sel"><i></i><i></i><i></i><i></i></span></span>
+                                      </div>
+                                      <div class="hib__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
+                                      <div class="hib__code"><div class="hib__file">MenuScreen.tsx</div>
+                                    <span class="cl" style="--i:0"><b class="k">export function</b> <b class="f">Menu</b>() {</span>
+                                    <span class="cl" style="--i:1">  <b class="k">const</b> { items } = <b class="f">useMenu</b>();</span>
+                                    <span class="cl" style="--i:2">  <b class="k">return</b> (</span>
+                                    <span class="cl" style="--i:3">    &lt;<b class="t">Screen</b>&gt;</span>
+                                    <span class="cl" style="--i:4">      &lt;<b class="t">SearchBar</b> /&gt;</span>
+                                    <span class="cl" style="--i:5">      &lt;<b class="t">Special</b> <b class="a">item</b>={items[0]} /&gt;</span>
+                                    <span class="cl" style="--i:6">      &lt;<b class="t">Popular</b> <b class="a">data</b>={items} /&gt;</span>
+                                    <span class="cl" style="--i:7">      &lt;<b class="t">CartBar</b> <b class="a">total</b>={cart.sum} /&gt;</span>
+                                    <span class="cl" style="--i:8">    &lt;/<b class="t">Screen</b>&gt;</span>
+                                    <span class="cl" style="--i:9">  );</span>
+                                    <span class="cl" style="--i:10">}</span>
+                                    </div>
+                                      <span class="hib__scan"></span>
+                                      <div class="hib__toast"><span class="hib__tick"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span><span><b>Order placed · Table 4</b><small>Flat white, croissant · ₹280</small></span></div>
+                                    </div>
+                                    <i class="hib__island"></i>
+                                    </div>
+                                    </div>
+
+                                    <div class="hib__dev hib__dev--web" data-sc="web">
+                                    <div class="hib__br">
+                                      <div class="hib__chrome"><span class="hib__dots"><i></i><i></i><i></i></span><span class="hib__url"><svg viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><em class="u-dev">localhost:3000</em><em class="u-live">forma.studio</em></span><span class="hib__cact"></span></div>
+                                      <div class="hib__scr hib__scr--web">
+                                        <div class="hb hb--nav" style="--i:0">
+                                          <span class="sk"><i style="--w:14%"></i></span>
+                                          <span class="wb__nav"><b>Forma</b><span><i>Shop</i><i>Studio</i><i>Journal</i></span><em><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12h-11zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg> Cart · 2</em></span>
+                                        </div>
+                                        <div class="wb__hero">
+                                          <div class="hb hb--copy" style="--i:1">
+                                            <span class="sk"><i style="--w:40%"></i><i style="--w:86%"></i><i style="--w:70%"></i><i style="--w:56%"></i></span>
+                                            <span class="wb__copy"><small>New season · 2026</small><b>Design that feels like home.</b><span>Sculptural seating, made to order in small batches.</span><span class="wb__ctas"><em>Shop now <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="hib__sel"><i></i><i></i><i></i><i></i></span></em><em class="ghost">Lookbook</em></span></span>
+                                          </div>
+                                          <div class="hb hb--img" style="--i:2">
+                                            <span class="sk"><u></u></span>
+                                            <span class="wb__img"><img src="images/hib/web-hero.webp" alt="" width="1000" height="560" loading="lazy" decoding="async"><span class="wb__ptag"><b>Sage lounge chair</b><small>₹42,000</small></span></span>
+                                          </div>
+                                        </div>
+                                        <div class="wb__grid">
+                                          <div class="hb hb--prod" style="--i:3"><span class="sk"><u></u></span><span class="wb__prod"><img src="images/hib/chair-yellow.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><b>Mellow armchair</b><small>₹28,500</small></span></div>
+                                          <div class="hb hb--prod" style="--i:4"><span class="sk"><u></u></span><span class="wb__prod"><img src="images/hib/chair-oak.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><b>Oak reading chair</b><small>₹19,900</small></span></div>
+                                          <div class="hb hb--prod" style="--i:5"><span class="sk"><u></u></span><span class="wb__prod"><img src="images/hib/chair-dark.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><b>Noir club chair</b><small>₹36,000</small></span></div>
+                                        </div>
+                                          <div class="hib__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
+                                        <div class="hib__code"><div class="hib__file">app/page.tsx</div>
+                                    <span class="cl" style="--i:0"><b class="k">export default async function</b> <b class="f">Home</b>() {</span>
+                                    <span class="cl" style="--i:1">  <b class="k">const</b> products = <b class="k">await</b> <b class="f">getProducts</b>();</span>
+                                    <span class="cl" style="--i:2">  <b class="k">return</b> (</span>
+                                    <span class="cl" style="--i:3">    &lt;<b class="t">main</b>&gt;</span>
+                                    <span class="cl" style="--i:4">      &lt;<b class="t">Nav</b> <b class="a">cart</b>={2} /&gt;</span>
+                                    <span class="cl" style="--i:5">      &lt;<b class="t">Hero</b> <b class="a">title</b>=<b class="s">"Design that feels…"</b> /&gt;</span>
+                                    <span class="cl" style="--i:6">      &lt;<b class="t">ProductGrid</b> <b class="a">items</b>={products} /&gt;</span>
+                                    <span class="cl" style="--i:7">    &lt;/<b class="t">main</b>&gt;</span>
+                                    <span class="cl" style="--i:8">  );</span>
+                                    <span class="cl" style="--i:9">}</span>
+                                    </div>
+                                        <span class="hib__scan"></span>
+                                        <div class="hib__toast"><span class="hib__tick hib__tick--dark"><svg viewBox="0 0 24 24"><path d="M12 4 21 20H3z"/></svg></span><span><b>Deployed to production</b><small>forma.studio · ready in 41s</small></span></div>
+                                      </div>
+                                    </div>
+                                    </div>
+
+                                    <div class="hib__dev hib__dev--ai" data-sc="ai">
+                                    <div class="hib__br hib__br--dark">
+                                      <div class="hib__chrome"><span class="hib__dots"><i></i><i></i><i></i></span><span class="hib__url"><svg viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><em class="u-dev">flows.app / lead-router</em><em class="u-live">flows.app / lead-router</em></span><span class="hib__cact"></span></div>
+                                      <div class="hib__scr hib__scr--ai">
+                                        <div class="hb hb--aihead" style="--i:0">
+                                          <span class="sk"><i style="--w:30%"></i></span>
+                                          <span class="ai__head"><span class="ai__crumb">Workflows <b>/ Lead router</b></span><span class="ai__acts"><span class="ai__toggle"><i></i><em class="off">Inactive</em><em class="on">Active</em></span><em class="ai__run"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg> Test run</em></span></span>
+                                        </div>
+                                        <div class="ai__canvas">
+                                          <svg class="ai__wires" viewBox="0 0 100 52" preserveAspectRatio="none" aria-hidden="true">
+                                            <path class="w" d="M26 26 H37"/>
+                                            <path class="w" d="M63 26 C 69 26, 69 9.5, 75 9.5"/>
+                                            <path class="w" d="M63 26 H75"/>
+                                            <path class="w" d="M63 26 C 69 26, 69 42.5, 75 42.5"/>
+                                            <path class="fl" d="M26 26 H37"/>
+                                            <path class="fl" d="M63 26 C 69 26, 69 9.5, 75 9.5"/>
+                                            <path class="fl" d="M63 26 H75"/>
+                                            <path class="fl" d="M63 26 C 69 26, 69 42.5, 75 42.5"/>
+                                          </svg>
+                                        <div class="hb hb--node n-trig" style="--i:1"><span class="sk"><i style="--w:56%"></i><i style="--w:36%"></i></span><span class="ai__node"><span class="ai__ic"><svg viewBox="0 0 24 24"><path d="M9 7a3.5 3.5 0 1 1 5.8 2.6L12 15M6.2 13.5a3.5 3.5 0 1 0 4.6 5.1H17M17.6 18.6a3.5 3.5 0 1 0-2.6-6"/></svg></span><span class="ai__nt"><b>New lead</b><small>Website form</small></span><i class="ai__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></i></span></div>
+                                        <div class="hb hb--node n-agent" style="--i:2"><span class="sk"><i style="--w:56%"></i><i style="--w:36%"></i></span><span class="ai__node"><span class="ai__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 10.2 20.5 12l-6.7 1.8L12 20.5l-1.8-6.7L3.5 12l6.7-1.8z"/></svg></span><span class="ai__nt"><b>AI Agent</b><small>Qualify &amp; draft reply</small></span><i class="ai__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></i><span class="ai__chips"><em>LLM</em><em>Memory</em><em>Tools</em></span><span class="hib__sel"><i></i><i></i><i></i><i></i></span></span></div>
+                                        <div class="hb hb--node n-crm" style="--i:3"><span class="sk"><i style="--w:56%"></i><i style="--w:36%"></i></span><span class="ai__node"><span class="ai__ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.9-3 3-4.6 5.5-4.6s4.6 1.6 5.5 4.6M16 5.2a3 3 0 0 1 0 5.6M18.5 14.8c1 .8 1.7 2.2 2 4.2"/></svg></span><span class="ai__nt"><b>CRM</b><small>Create contact</small></span><i class="ai__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></i></span></div>
+                                        <div class="hb hb--node n-slack" style="--i:4"><span class="sk"><i style="--w:56%"></i><i style="--w:36%"></i></span><span class="ai__node"><span class="ai__ic"><svg viewBox="0 0 24 24"><path d="M9 4 7 20M17 4l-2 16M4.5 9h16M3.5 15h16"/></svg></span><span class="ai__nt"><b>Slack</b><small>Alert #sales</small></span><i class="ai__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></i></span></div>
+                                        <div class="hb hb--node n-mail" style="--i:5"><span class="sk"><i style="--w:56%"></i><i style="--w:36%"></i></span><span class="ai__node"><span class="ai__ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span class="ai__nt"><b>Email</b><small>Send reply</small></span><i class="ai__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></i></span></div>
+                                        </div>
+                                          <div class="hib__cursor"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13 1.9-5.4L13.5 6.7z"/></svg><span>Sumanth</span></div>
+                                        <div class="hib__code"><div class="hib__file">lead-agent.ts</div>
+                                    <span class="cl" style="--i:0"><b class="k">const</b> agent = <b class="k">new</b> <b class="f">Agent</b>({</span>
+                                    <span class="cl" style="--i:1">  <b class="a">model</b>: <b class="s">'llm-large'</b>, <b class="a">temperature</b>: 0.2,</span>
+                                    <span class="cl" style="--i:2">  <b class="a">instructions</b>: <b class="s">`Score the lead 0-100,</b></span>
+                                    <span class="cl" style="--i:3">    <b class="s">find the intent, draft a short reply.`</b>,</span>
+                                    <span class="cl" style="--i:4">  <b class="a">tools</b>: [crm.<b class="f">createContact</b>, slack.<b class="f">notify</b>, mail.<b class="f">send</b>],</span>
+                                    <span class="cl" style="--i:5">});</span>
+                                    <span class="cl" style="--i:6"></span>
+                                    <span class="cl" style="--i:7">webhooks.<b class="f">on</b>(<b class="s">'lead.created'</b>, <b class="k">async</b> (lead) =&gt; {</span>
+                                    <span class="cl" style="--i:8">  <b class="k">const</b> r = <b class="k">await</b> agent.<b class="f">run</b>(lead);</span>
+                                    <span class="cl" style="--i:9">  <b class="k">await</b> log.<b class="f">save</b>(r);</span>
+                                    <span class="cl" style="--i:10">});</span>
+                                    </div>
+                                        <span class="hib__scan"></span>
+                                        <div class="hib__toast hib__toast--dark"><span class="hib__tick"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span><span><b>Lead qualified · score 86</b><small>Contact created · #sales notified · reply sent in 38s</small></span></div>
+                                      </div>
+                                    </div>
+                                    </div>
+
+                                    <!-- evidence cards, two per step and scene -->
+                                    <div class="hib__card ca" data-key="app-1"><small>User flow</small><span class="hib__flow"><em>Menu</em><i></i><em>Cart</em><i></i><em>Pay</em></span></div>
+                                    <div class="hib__card cb hib__note" data-key="app-1"><small>The goal</small><b>Order a coffee in three taps.</b></div>
+                                    <div class="hib__card ca" data-key="app-2"><small>Colour</small><span class="hib__sw"><i style="--c:#F6F2EC"></i><i style="--c:#1C1917"></i><i style="--c:#ECC47E"></i><i style="--c:#86AB70"></i></span></div>
+                                    <div class="hib__card cb" data-key="app-2"><small>Type</small><span class="hib__type"><b>Aa</b><span>Inter<br>DM Serif</span></span></div>
+                                    <div class="hib__card ca hib__term" data-key="app-3"><small>Terminal</small><span class="tl" style="--i:0"><em>$</em> npm test</span><span class="tl ok" style="--i:1">✓ 24 tests passed</span><span class="tl ok" style="--i:2">✓ Android build ready</span></div>
+                                    <div class="hib__card cb" data-key="app-3"><small>API</small><span class="hib__api"><i></i><b>GET /menu</b><em>200 OK · 84 ms</em></span></div>
+                                    <div class="hib__card ca hib__play" data-key="app-4"><span class="hib__gp"><svg viewBox="0 0 24 24"><path d="M4.2 2.6 13.6 12l-9.4 9.4c-.3-.2-.5-.6-.5-1V3.6c0-.4.2-.8.5-1zM14.6 13l2.5 2.5-10.4 5.9zM14.6 11 6.7 2.6l10.4 5.9zM18.2 9.1l2.6 1.5c.8.5.8 1.6 0 2.1l-2.6 1.5-2.6-2.6z"/></svg></span><span><small>Live on</small><b>Google Play</b></span></div>
+                                    <div class="hib__card cb" data-key="app-4"><small>Active users</small><b class="hib__count" data-to="1284">0</b><span class="hib__spark"><i style="--h:.3"></i><i style="--h:.42"></i><i style="--h:.38"></i><i style="--h:.6"></i><i style="--h:.55"></i><i style="--h:.78"></i><i style="--h:1"></i></span></div>
+                                    <div class="hib__card ca" data-key="web-1"><small>Sitemap</small><span class="hib__flow"><em>Home</em><i></i><em>Shop</em><i></i><em>Checkout</em></span></div>
+                                    <div class="hib__card cb hib__note" data-key="web-1"><small>The goal</small><b>Turn visitors into buyers.</b></div>
+                                    <div class="hib__card ca" data-key="web-2"><small>Colour</small><span class="hib__sw"><i style="--c:#F4F1EA"></i><i style="--c:#1E1E1C"></i><i style="--c:#7FA36B"></i><i style="--c:#E6CF7A"></i></span></div>
+                                    <div class="hib__card cb" data-key="web-2"><small>Breakpoints</small><span class="hib__bp"><i style="--w:3.2rem">390</i><i style="--w:5rem">768</i><i style="--w:7.4rem">1440</i></span></div>
+                                    <div class="hib__card ca hib__term" data-key="web-3"><small>Terminal</small><span class="tl" style="--i:0"><em>$</em> next build</span><span class="tl ok" style="--i:1">✓ Compiled in 8.2s</span><span class="tl ok" style="--i:2">✓ 14 pages generated</span></div>
+                                    <div class="hib__card cb" data-key="web-3"><small>CMS</small><span class="hib__api"><i></i><b>GET /products</b><em>200 OK · 62 ms</em></span></div>
+                                    <div class="hib__card ca" data-key="web-4"><small>Lighthouse</small><span class="hib__rings"><span class="hib__ring"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>Perf</small></span><span class="hib__ring"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>A11y</small></span><span class="hib__ring"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>Best</small></span><span class="hib__ring"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15"/></svg><b>100</b><small>SEO</small></span></span></div>
+                                    <div class="hib__card cb" data-key="web-4"><small>Visitors · 7 days</small><b class="hib__count" data-to="2418">0</b><span class="hib__spark"><i style="--h:.35"></i><i style="--h:.3"></i><i style="--h:.5"></i><i style="--h:.48"></i><i style="--h:.7"></i><i style="--h:.82"></i><i style="--h:1"></i></span></div>
+                                    <div class="hib__card ca" data-key="ai-1"><small>Process</small><span class="hib__flow"><em>Lead</em><i></i><em>Agent</em><i></i><em>Team</em></span></div>
+                                    <div class="hib__card cb hib__note" data-key="ai-1"><small>The goal</small><b>Reply to every lead in under a minute.</b></div>
+                                    <div class="hib__card ca" data-key="ai-2"><small>Agent prompt</small><span class="hib__prompt">Score the lead from 0 to 100, find the intent and draft a short, friendly reply.</span></div>
+                                    <div class="hib__card cb" data-key="ai-2"><small>Tools</small><span class="hib__tools"><em><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.9-3 3-4.6 5.5-4.6s4.6 1.6 5.5 4.6M16 5.2a3 3 0 0 1 0 5.6M18.5 14.8c1 .8 1.7 2.2 2 4.2"/></svg> CRM</em><em><svg viewBox="0 0 24 24"><path d="M9 4 7 20M17 4l-2 16M4.5 9h16M3.5 15h16"/></svg> Slack</em><em><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg> Email</em></span></div>
+                                    <div class="hib__card ca hib__term" data-key="ai-3"><small>Evals</small><span class="tl" style="--i:0"><em>$</em> npm run eval</span><span class="tl ok" style="--i:1">✓ 18 / 18 sample leads</span><span class="tl ok" style="--i:2">✓ Replies on brand</span></div>
+                                    <div class="hib__card cb" data-key="ai-3"><small>Webhook</small><span class="hib__api"><i></i><b>POST /lead</b><em>200 OK · 1.2 s</em></span></div>
+                                    <div class="hib__card ca" data-key="ai-4"><small>Runs today</small><b class="hib__count" data-to="1284">0</b><span class="hib__spark"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.5"></i><i style="--h:.7"></i><i style="--h:.66"></i><i style="--h:.86"></i><i style="--h:1"></i></span></div>
+                                    <div class="hib__card cb" data-key="ai-4"><small>Avg. reply time</small><b class="hib__big">38<span>s</span></b><span class="hib__delta">↓ from 6 hours</span></div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div> <!-- end about-build -->
+
+
                 <div class="row about-expertise">
                     <div class="column lg-12">
 
                         <div class="xph" data-reveal>
                             <h2 class="text-pretitle">Expertise</h2>
-                            <p class="xph__title">Twelve crafts, <em>one product.</em></p>
+                            <p class="xph__title">Six crafts, <em>one product.</em></p>
                         </div>
 
                         <div class="xpg">
                             <figure class="xps" data-reveal aria-label="Illustration for the selected skill">
-                                <div class="xps__bar"><span class="xps__idx">01 / 12</span><span class="xps__tag">Build</span></div>
+                                <div class="xps__bar"><span class="xps__idx">01 / 06</span><span class="xps__tag">Build</span></div>
                                 <div class="xps__fig"></div>
                                 <span class="xps__hint" aria-hidden="true">Move your cursor over the drawing</span>
                                 <figcaption class="xps__cap"><b class="xps__name">Full-stack Product Development</b><span class="xps__read">rest</span></figcaption>
@@ -476,7 +479,7 @@
                                 <li data-reveal>
                                     <button type="button" class="xpr" data-fig="cabinet" data-i="01" data-tag="Build" aria-pressed="true">
                                         <em>01</em>
-                                        <span class="xpr__t"><b>Full-stack Product Development</b><small>Idea to production, end to end</small></span>
+                                        <span class="xpr__t"><b>Full-stack Product Development</b><small>Frontend, backend, APIs and databases, end to end</small></span>
                                         <i class="xpr__tag">Build</i>
                                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                                     </button>
@@ -484,87 +487,39 @@
                                 <li data-reveal>
                                     <button type="button" class="xpr" data-fig="laptop" data-i="02" data-tag="Build" aria-pressed="false">
                                         <em>02</em>
-                                        <span class="xpr__t"><b>React &amp; Next.js</b><small>Fast, responsive web apps and sites</small></span>
+                                        <span class="xpr__t"><b>React &amp; Next.js</b><small>Fast, responsive websites and web apps</small></span>
                                         <i class="xpr__tag">Build</i>
                                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                                     </button>
                                 </li>
                                 <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="patch" data-i="03" data-tag="Build" aria-pressed="false">
+                                    <button type="button" class="xpr" data-fig="phone" data-i="03" data-tag="Mobile" aria-pressed="false">
                                         <em>03</em>
-                                        <span class="xpr__t"><b>API Integration</b><small>REST and third-party services, wired up</small></span>
-                                        <i class="xpr__tag">Build</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="terminal" data-i="04" data-tag="Build" aria-pressed="false">
-                                        <em>04</em>
-                                        <span class="xpr__t"><b>Backend Development</b><small>Node.js, Express and databases</small></span>
-                                        <i class="xpr__tag">Build</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="phone" data-i="05" data-tag="Mobile" aria-pressed="false">
-                                        <em>05</em>
                                         <span class="xpr__t"><b>React Native &amp; Expo</b><small>Android apps live on Google Play</small></span>
                                         <i class="xpr__tag">Mobile</i>
                                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                                     </button>
                                 </li>
                                 <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="exploded" data-i="06" data-tag="Design" aria-pressed="false">
+                                    <button type="button" class="xpr" data-fig="exploded" data-i="04" data-tag="Design" aria-pressed="false">
+                                        <em>04</em>
+                                        <span class="xpr__t"><b>UI/UX &amp; Product Design</b><small>Flows, screens, systems and dashboards in Figma</small></span>
+                                        <i class="xpr__tag">Design</i>
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                                    </button>
+                                </li>
+                                <li data-reveal>
+                                    <button type="button" class="xpr" data-fig="router" data-i="05" data-tag="AI" aria-pressed="false">
+                                        <em>05</em>
+                                        <span class="xpr__t"><b>AI, Agents &amp; Automation</b><small>AI features, agents and workflows that run themselves</small></span>
+                                        <i class="xpr__tag">AI</i>
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                                    </button>
+                                </li>
+                                <li data-reveal>
+                                    <button type="button" class="xpr" data-fig="branches" data-i="06" data-tag="Ship" aria-pressed="false">
                                         <em>06</em>
-                                        <span class="xpr__t"><b>UI/UX &amp; Product Design</b><small>Flows, screens and systems in Figma</small></span>
-                                        <i class="xpr__tag">Design</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="plot" data-i="07" data-tag="Design" aria-pressed="false">
-                                        <em>07</em>
-                                        <span class="xpr__t"><b>Data Visualization</b><small>Dashboards that read at a glance</small></span>
-                                        <i class="xpr__tag">Design</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="router" data-i="08" data-tag="AI" aria-pressed="false">
-                                        <em>08</em>
-                                        <span class="xpr__t"><b>AI &amp; Agentic Systems</b><small>Agents and AI-powered features</small></span>
-                                        <i class="xpr__tag">AI</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="keyboard" data-i="09" data-tag="AI" aria-pressed="false">
-                                        <em>09</em>
-                                        <span class="xpr__t"><b>AI-assisted Development</b><small>Prototyping and shipping faster with AI</small></span>
-                                        <i class="xpr__tag">AI</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="slow" data-i="10" data-tag="AI" aria-pressed="false">
-                                        <em>10</em>
-                                        <span class="xpr__t"><b>Automation &amp; Workflows</b><small>Tools connected so work runs itself</small></span>
-                                        <i class="xpr__tag">AI</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="turntable" data-i="11" data-tag="Ship" aria-pressed="false">
-                                        <em>11</em>
-                                        <span class="xpr__t"><b>Rapid Prototyping</b><small>Ideas tested in days, not months</small></span>
-                                        <i class="xpr__tag">Ship</i>
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                                    </button>
-                                </li>
-                                <li data-reveal>
-                                    <button type="button" class="xpr" data-fig="branches" data-i="12" data-tag="Ship" aria-pressed="false">
-                                        <em>12</em>
-                                        <span class="xpr__t"><b>Product Engineering</b><small>Ship, measure, iterate</small></span>
+                                        <span class="xpr__t"><b>Rapid Prototyping &amp; Iteration</b><small>Built fast with AI, then shipped, measured, improved</small></span>
                                         <i class="xpr__tag">Ship</i>
                                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                                     </button>
@@ -595,6 +550,7 @@
                                 </div>
                                 <div class="timeline__desc">
                                     <ul>
+                                        <li><strong>Nakul X</strong> (Android, in development): Flutter frontend, UI/UX and API integration for a 1:1 messaging and calling app that translates voice in real time between Indian languages (Bhashini), with an AI calling agent that answers for you.</li>
                                         <li><strong>Mirchi35 Studio</strong> (Android, live on Google Play): UI/UX in Figma, React Native (Expo) development, frontend architecture, API integration, testing and debugging, Android build and Play Store launch.</li>
                                         <li><strong>Mirchi35 Community Connect</strong> (Android, live on Google Play): UI/UX, React Native (Expo) frontend, API integration, testing, Android build and Play Store deployment.</li>
                                         <li><strong>Mirchi35 Website</strong>: responsive UI implementation, optimization and testing.</li>
@@ -606,13 +562,14 @@
                                 <div class="timeline__bullet"></div>
                                 <div class="timeline__header">
                                     <h3 class="timeline__title">Freelance</h3>
-                                    <p class="timeline__meta">Full-stack Developer &amp; UI/UX Designer</p>
+                                    <p class="timeline__meta">Full-stack Developer, UI/UX Designer &amp; AI Video Creator</p>
                                     <p class="timeline__timeframe">Part-time, alongside Mirchi35 · Present</p>
                                 </div>
                                 <div class="timeline__desc">
                                     <ul>
+                                        <li><strong>LiveSAFE</strong> (livesafe.in): the full UI/UX design and frontend build in Next.js, from the marketing site and campaign landing pages to the admin CMS, plus the brand's AI-generated film series.</li>
+                                        <li><strong>AI video</strong>: AI video generation and editing, animated explainers and product demo edits.</li>
                                         <li>Product UI/UX in Figma, from user flows to visual systems.</li>
-                                        <li>Turning product requirements into working, responsive interfaces.</li>
                                         <li>Selected work: <strong>GT-Five</strong> (app UI/UX, logo, posters and banners), <strong>Vakya</strong> (design and frontend).</li>
                                     </ul>
                                 </div>
@@ -1002,39 +959,39 @@
                                 </template>
                             </article>
 
-                            <!-- 07 · Mirchi35 Website -->
-                            <article class="pcard" data-cat="web" data-reveal style="--accent: #ff5a1f; --tint: #24120b;">
+                            <!-- 07 · LiveSAFE -->
+                            <article class="pcard" data-cat="web design ai" data-reveal style="--accent: #e46ad8; --tint: #1d0f22;">
                                 <div class="pcard__media media--browser">
                                     <div class="browser">
-                                        <div class="browser__bar"><i></i><i></i><i></i><span>mirchi35.com</span></div>
-                                        <img src="images/projects/mirchi35-web.jpg" alt="Mirchi35 website hero" loading="lazy">
+                                        <div class="browser__bar"><i></i><i></i><i></i><span>livesafe.in</span></div>
+                                        <img src="images/projects/livesafe-web.jpg" alt="LiveSAFE: Live connected. Live well." loading="lazy">
                                     </div>
                                 </div>
                                 <div class="pcard__body">
                                     <div class="pcard__meta">
                                         <span class="pcard__index">07</span>
-                                        <span class="badge badge--live"><i></i>Live</span>
+                                        <span class="badge badge--live"><i></i>Live · Freelance</span>
                                     </div>
-                                    <p class="pcard__cat">Next.js / React · UI/UX · Frontend</p>
-                                    <h3 class="pcard__title">Mirchi35 Website</h3>
-                                    <p class="pcard__desc">The marketing site for Mirchi35's live discovery platform: UI implementation, responsive frontend, optimization and testing.</p>
-                                    <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Motion</li></ul>
+                                    <p class="pcard__cat">Next.js · UI/UX · Frontend · AI Video</p>
+                                    <h3 class="pcard__title">LiveSAFE</h3>
+                                    <p class="pcard__desc">The website for LiveSAFE, which audits and manages wireless EMR exposure in homes, schools and workplaces. I designed the UI/UX, built the whole frontend and produced the brand's AI film series.</p>
+                                    <ul class="tags"><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>GSAP</li><li>AI Video</li></ul>
                                     <div class="pcard__actions">
                                         <button type="button" class="pbtn pbtn--solid" data-open>Case study <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-                                        <a class="pbtn" href="https://mirchi35.com/" target="_blank" rel="noopener noreferrer">mirchi35.com <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                                        <a class="pbtn" href="https://livesafe.in/" target="_blank" rel="noopener noreferrer">livesafe.in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                                     </div>
                                 </div>
                                 <template class="pcard__detail">
-                                    <div class="pm-gallery"><img class="is-wide" src="images/projects/mirchi35-web.jpg" alt="Mirchi35 website hero, dark theme"><img class="is-wide" src="images/projects/mirchi35-web-2.jpg" alt="Mirchi35 website hero, light theme"><img class="is-wide" src="images/projects/mirchi35-web-3.jpg" alt="Mirchi35 website: why choose Mirchi35"></div>
-                                    <div class="pm-head"><div><p class="pcard__cat">Next.js / React · UI/UX · Frontend</p><h3 class="pm-title">Mirchi35 Website</h3></div></div>
-                                    <p class="pm-lead">The website for Mirchi35, India's live local-discovery platform.</p>
+                                    <div class="pm-gallery"><img class="is-wide" src="images/projects/livesafe-web.jpg" alt="LiveSAFE: Live connected. Live well."><img class="is-wide" src="images/projects/livesafe-film-1.jpg" alt="Still from the LiveSAFE AI film for architects"><img class="is-wide" src="images/projects/livesafe-film-2.jpg" alt="Still from the LiveSAFE AI film for schools"><img class="is-wide" src="images/projects/livesafe-film-3.jpg" alt="Still from the LiveSAFE AI film for parents: a home audit, bedrooms first"></div>
+                                    <div class="pm-head"><div><p class="pcard__cat">Freelance · UI/UX · Frontend · AI Video</p><h3 class="pm-title">LiveSAFE</h3></div></div>
+                                    <p class="pm-lead">LiveSAFE runs wireless EMR audits, management and verification for homes, workplaces and buildings. Live connected. Live well.</p>
                                     <div class="pm-cols">
-                                        <section><h4>Role</h4><p>Frontend developer at Mirchi35.</p></section>
-                                        <section><h4>What I worked on</h4><ul class="pm-list"><li>UI implementation</li><li>Responsive frontend</li><li>Optimization and testing</li></ul></section>
+                                        <section><h4>Role</h4><p>Freelance. I owned the UI/UX design and the whole frontend integration, and generated the AI film series the brand uses across the site and its campaigns.</p></section>
+                                        <section><h4>What I worked on</h4><ul class="pm-list"><li>UI/UX design and visual system</li><li>Next.js frontend with GSAP and Lenis motion</li><li>Campaign landing pages with a one-question-at-a-time call-back form</li><li>White-paper and lead request flows</li><li>Admin CMS for posts</li><li>SEO and social share images</li><li>AI film series for architects, schools, facilities teams and parents</li></ul></section>
                                     </div>
                                     <h4>Tech</h4>
-                                    <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Motion</li></ul>
-                                    <div class="pm-links"><a class="pbtn pbtn--solid" href="https://mirchi35.com/" target="_blank" rel="noopener noreferrer">Visit mirchi35.com <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                                    <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>GSAP</li><li>Lenis</li><li>Motion</li><li>TipTap</li><li>AI video generation</li></ul>
+                                    <div class="pm-links"><a class="pbtn pbtn--solid" href="https://livesafe.in/" target="_blank" rel="noopener noreferrer">Visit livesafe.in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
                                 </template>
                             </article>
 
@@ -1081,38 +1038,44 @@
                         <div class="more" data-reveal>
                             <h3 class="text-pretitle">More projects</h3>
                             <div class="more__grid">
-                                <a class="xcard" href="https://vakya.fun/" target="_blank" rel="noopener noreferrer">
+                                <a class="xcard" href="https://mirchi35.com/" target="_blank" rel="noopener noreferrer">
                                     <span class="xcard__top"><span class="xcard__id">PRJ-01</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <strong class="xcard__title">Mirchi35 Website</strong>
+                                    <span class="xcard__desc">The marketing site for Mirchi35's live local-discovery platform: UI implementation, responsive frontend, optimization and testing.</span>
+                                    <span class="xcard__foot"><span>Next.js · TypeScript · Tailwind CSS</span><span class="xcard__roll"><span class="xcard__url">mirchi35.com</span><span class="xcard__cta">Open project &rarr;</span></span></span>
+                                </a>
+                                <a class="xcard" href="https://vakya.fun/" target="_blank" rel="noopener noreferrer">
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-02</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">Vakya</strong>
                                     <span class="xcard__desc">A Bhagavad Gita verse on your lock screen, every day. Landing page design and build.</span>
                                     <span class="xcard__foot"><span>Next.js · React · GSAP · Motion</span><span class="xcard__roll"><span class="xcard__url">vakya.fun</span><span class="xcard__cta">Open project &rarr;</span></span></span>
                                 </a>
                                 <a class="xcard" href="https://oryx-ai.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                    <span class="xcard__top"><span class="xcard__id">PRJ-02</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-03</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">Oryx AI</strong>
                                     <span class="xcard__desc">Training datasets and evaluation tools for AI/LLM models.</span>
                                     <span class="xcard__foot"><span>Node.js · React · Python · Tailwind CSS</span><span class="xcard__roll"><span class="xcard__url">oryx-ai.vercel.app</span><span class="xcard__cta">Open project &rarr;</span></span></span>
                                 </a>
                                 <a class="xcard" href="https://codestack-sigma.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                    <span class="xcard__top"><span class="xcard__id">PRJ-03</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-04</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">Code Stack</strong>
                                     <span class="xcard__desc">Open-source directory of developer tools, frameworks and learning resources.</span>
                                     <span class="xcard__foot"><span>Next.js · TypeScript · React · Tailwind CSS</span><span class="xcard__roll"><span class="xcard__url">codestack-sigma.vercel.app</span><span class="xcard__cta">Open project &rarr;</span></span></span>
                                 </a>
                                 <a class="xcard" href="https://image-pi-dusky.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                    <span class="xcard__top"><span class="xcard__id">PRJ-04</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-05</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">image-π</strong>
                                     <span class="xcard__desc">Privacy-first image toolkit that runs entirely in the browser.</span>
                                     <span class="xcard__foot"><span>React · TypeScript · Canvas API</span><span class="xcard__roll"><span class="xcard__url">image-pi-dusky.vercel.app</span><span class="xcard__cta">Open project &rarr;</span></span></span>
                                 </a>
                                 <a class="xcard" href="https://salary-split-three.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                    <span class="xcard__top"><span class="xcard__id">PRJ-05</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-06</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">Salary Split</strong>
                                     <span class="xcard__desc">Break a salary into monthly, weekly, daily and hourly figures, across currencies.</span>
                                     <span class="xcard__foot"><span>React · API Integration</span><span class="xcard__roll"><span class="xcard__url">salary-split-three.vercel.app</span><span class="xcard__cta">Open project &rarr;</span></span></span>
                                 </a>
                                 <a class="xcard" href="https://terminal-portfolio-seven-kohl.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                    <span class="xcard__top"><span class="xcard__id">PRJ-06</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
+                                    <span class="xcard__top"><span class="xcard__id">PRJ-07</span><span class="xcard__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span>
                                     <strong class="xcard__title">Terminal Portfolio</strong>
                                     <span class="xcard__desc">A portfolio you navigate by typing commands, styled like a terminal.</span>
                                     <span class="xcard__foot"><span>Next.js · React</span><span class="xcard__roll"><span class="xcard__url">terminal-portfolio-seven-kohl.vercel.app</span><span class="xcard__cta">Open project &rarr;</span></span></span>

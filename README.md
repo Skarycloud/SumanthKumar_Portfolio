@@ -45,7 +45,7 @@ The About section tells my process as live, interactive scenes that rotate on th
 
 ### Expertise, drawn in hairlines
 
-Twelve skills, each paired with an isometric line drawing from [Hairline](https://hairline.lucasmarkes.com/). Hover a skill and its drawing crossfades in; move onto the drawing and it reacts to your cursor.
+Six skills, each paired with an isometric line drawing from [Hairline](https://hairline.lucasmarkes.com/). Hover a skill and its drawing crossfades in; move onto the drawing and it reacts to your cursor.
 
 <p align="center"><img src="docs/media/expertise.gif" alt="Hovering skills swaps the Hairline drawing" width="85%" /></p>
 

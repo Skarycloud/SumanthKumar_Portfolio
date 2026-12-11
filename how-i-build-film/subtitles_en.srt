@@ -1,0 +1,135 @@
+1
+00:00:04,850 --> 00:00:08,725
+One click, and every café on the street goes live.
+
+2
+00:00:08,725 --> 00:00:12,350
+If it breaks, it breaks in front of everyone.
+
+3
+00:00:12,350 --> 00:00:14,990
+Wait, wait! You don't just click.
+
+4
+00:00:14,990 --> 00:00:18,230
+Let me start from the beginning.
+
+5
+00:00:21,350 --> 00:00:22,350
+Meet a little café on a busy street.
+
+6
+00:00:22,350 --> 00:00:25,340
+Hi! I'm S2-K1, Sumanth's assistant.
+
+7
+00:00:25,340 --> 00:00:29,100
+He builds apps that real people use.
+
+8
+00:00:33,128 --> 00:00:37,260
+Great coffee, and one very tired printer.
+
+9
+00:00:45,100 --> 00:00:47,379
+Good products don't start with code.
+
+10
+00:00:47,379 --> 00:00:51,460
+They start with a problem, and the people who have it.
+
+11
+00:00:51,600 --> 00:00:55,099
+Step one: sketch. Every screen is a box.
+
+12
+00:00:55,099 --> 00:00:58,600
+The path between them is a street.
+
+13
+00:00:58,600 --> 00:01:00,186
+Sketches are cheap.
+
+14
+00:01:00,186 --> 00:01:02,941
+Moving a box today takes seconds.
+
+15
+00:01:02,941 --> 00:01:06,880
+Moving it in finished code takes days.
+
+16
+00:01:07,350 --> 00:01:08,837
+Step two: design.
+
+17
+00:01:08,837 --> 00:01:15,350
+Colour, type and real photos, so it feels right the moment it opens.
+
+18
+00:01:15,350 --> 00:01:20,030
+Then a real person tries it, before a single line of code.
+
+19
+00:01:23,100 --> 00:01:28,340
+And very often, the first tester can't find the one thing she came for.
+
+20
+00:01:31,100 --> 00:01:33,954
+One small move, and it just works.
+
+21
+00:01:33,954 --> 00:01:36,600
+That's why you test early.
+
+22
+00:01:36,600 --> 00:01:38,238
+Step three: build.
+
+23
+00:01:38,238 --> 00:01:44,480
+The design becomes real code: a web app, wired to a database.
+
+24
+00:01:45,100 --> 00:01:50,100
+Change the price once, and every phone in the café updates together.
+
+25
+00:01:50,350 --> 00:01:56,310
+Then tests check every screen, so nothing breaks when real people arrive.
+
+26
+00:01:56,850 --> 00:01:59,610
+Which brings us back to tonight.
+
+27
+00:02:02,600 --> 00:02:06,960
+Live. Guests just scan, and browse.
+
+28
+00:02:07,600 --> 00:02:12,600
+That idea became eMenu, the menu platform Sumanth founded.
+
+29
+00:02:13,100 --> 00:02:14,777
+And launch isn't the end.
+
+30
+00:02:14,777 --> 00:02:19,850
+Real people show you what to build next, and the loop starts again.
+
+31
+00:02:19,850 --> 00:02:23,143
+Websites, Android apps, AI automations.
+
+32
+00:02:23,143 --> 00:02:26,530
+The same four steps, every time.
+
+33
+00:02:26,600 --> 00:02:28,333
+Got an idea of your own?
+
+34
+00:02:28,333 --> 00:02:32,400
+Tell me about it, or just say hello to Sumanth.

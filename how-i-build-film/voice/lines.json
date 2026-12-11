@@ -1,0 +1,109 @@
+[
+ {
+  "id": "L00",
+  "text": "Hi! I'm S2-K1, Sumanth's assistant. He builds apps that real people use.",
+  "take": "a",
+  "asr": "Hey, I'm S2-K1, Suman's assistant. He builds apps that real people use. And tonight, he's about to launch one.",
+  "note": "ElevenLabs eleven_v4, Meenakshi, prompt prefixed [warm, friendly]; first 0.42 s (silent tag) trimmed. Whisper drops the soft 'th' of Sumanth's, as it did for L19. | v3: trimmed at 6.15 s (dropped \"And tonight, he's about to launch one.\"), plays mid-film after the title"
+ },
+ {
+  "id": "L01",
+  "text": "One click, and every café on the street goes live. If it breaks, it breaks in front of everyone.",
+  "take": "a",
+  "asr": "One click and every cafe on the street goes live. If it breaks, it breaks in front of everyone."
+ },
+ {
+  "id": "L02",
+  "text": "Wait, wait! You don't just click. Let me start from the beginning.",
+  "take": "a"
+ },
+ {
+  "id": "L03",
+  "text": "Meet a little café on a busy street. Great coffee, and one very tired printer.",
+  "take": "b"
+ },
+ {
+  "id": "L04",
+  "text": "Good products don't start with code. They start with a problem, and the people who have it.",
+  "take": "b"
+ },
+ {
+  "id": "L05",
+  "text": "Step one: sketch. Every screen is a box. The path between them is a street.",
+  "take": "a"
+ },
+ {
+  "id": "L06",
+  "text": "Sketches are cheap. Moving a box today takes seconds. Moving it in finished code takes days.",
+  "take": "a"
+ },
+ {
+  "id": "L07",
+  "text": "Step two: design. Colour, type and real photos, so it feels right the moment it opens.",
+  "take": "a",
+  "asr": "Step two: design. Color, type and real photos, so it feels right the moment it opens."
+ },
+ {
+  "id": "L08",
+  "text": "Then a real person tries it, before a single line of code.",
+  "take": "b"
+ },
+ {
+  "id": "L09",
+  "text": "And very often, the first tester can't find the one thing she came for.",
+  "take": "a"
+ },
+ {
+  "id": "L10",
+  "text": "One small move, and it just works. That's why you test early.",
+  "take": "a"
+ },
+ {
+  "id": "L11",
+  "text": "Step three: build. The design becomes real code: a web app, wired to a database.",
+  "take": "a"
+ },
+ {
+  "id": "L12",
+  "text": "Change the price once, and every phone in the café updates together.",
+  "take": "a",
+  "asr": "Change the price once and every phone in the cafe updates together."
+ },
+ {
+  "id": "L13",
+  "text": "Then tests check every screen, so nothing breaks when real people arrive.",
+  "take": "a"
+ },
+ {
+  "id": "L14",
+  "text": "Which brings us back to tonight.",
+  "take": "a"
+ },
+ {
+  "id": "L15",
+  "text": "Live. Guests just scan, and browse.",
+  "take": "a"
+ },
+ {
+  "id": "L16",
+  "text": "That idea became eMenu, the menu platform Sumanth founded.",
+  "take": "a",
+  "asr": "That idea became E-Menu, the menu platform Sumanth founded."
+ },
+ {
+  "id": "L17",
+  "text": "And launch isn't the end. Real people show you what to build next, and the loop starts again.",
+  "take": "b"
+ },
+ {
+  "id": "L18",
+  "text": "Websites, Android apps, AI automations. The same four steps, every time.",
+  "take": "a"
+ },
+ {
+  "id": "L19",
+  "text": "Got an idea of your own? Tell me about it, or just say hello to Sumanth.",
+  "take": "a",
+  "asr": "Got an idea of your own? Tell me about it. Or just say hello to Sumant."
+ }
+]

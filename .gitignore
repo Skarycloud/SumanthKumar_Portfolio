@@ -1,0 +1,13 @@
+# video files (rendered films are shared elsewhere, not kept in git)
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+# "One Click" film: render output and generated audio (rebuilt by how-i-build-film/build.sh)
+how-i-build-film/out/
+how-i-build-film/music/*.wav
+how-i-build-film/look/
+
+# editor/tool backups
+*.bak

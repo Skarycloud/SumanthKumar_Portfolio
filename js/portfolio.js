@@ -378,76 +378,77 @@
     }; // end ssMarquee
 
 
-   /* The Build Loop (about section)
-    * Two scenes, each a 4-step loop: a mobile app (Figma -> React Native
-    * -> APIs -> Google Play) and an AI automation web app (workflow ->
-    * prompt -> test run -> live). A switch picks the scene; after a full
-    * loop the next scene plays. Runs only while visible; pauses on hover
-    * and in hidden tabs; still frames for reduced motion.
+   /* How I build (about section)
+    * Three products (mobile app, website, AI automation), the same four
+    * steps: Sketch -> Design -> Build -> Launch. Sets data-scene,
+    * data-step and data-key on .hib; the choreography is all CSS.
+    * Plays by itself (keeps playing on hover); after the four steps the
+    * next product plays. Runs only on screen and in a visible tab. The
+    * switch picks a product, the steps can be clicked or arrowed through.
+    * Reduced motion: still frames, no auto-advance.
     * -------------------------------------------------- */
-    const SCENES = {
-        mobile: {
-            dur  : { 1: 3800, 2: 3800, 3: 3600, 4: 4200 },
-            names: { 1: 'Design in Figma', 2: 'Build in React Native', 3: 'Connect APIs and run tests', 4: 'Ship to Google Play' },
-        },
-        site: {
-            dur  : { 1: 3800, 2: 3900, 3: 4000, 4: 4200 },
-            names: { 1: 'Design the layout', 2: 'Build it in Next.js', 3: 'Optimize to perfect Lighthouse scores', 4: 'Launch on a live domain' },
-        },
-        web: {
-            dur  : { 1: 3900, 2: 4300, 3: 4200, 4: 4400 },
-            names: { 1: 'Design the workflow', 2: 'Write the AI agent prompt', 3: 'Test run on a new lead', 4: 'Live in production' },
-        },
-    };
+    const ssHowIBuild = function() {
 
-    function makeLoop(bl, cfg, onCycle) {
+        const hib = document.querySelector('.hib');
+        if (!hib) return;
 
-        const stage = bl.querySelector('.bl__stage');
-        const tabs  = Array.prototype.slice.call(bl.querySelectorAll('[data-go]'));
-        const live  = bl.querySelector('.bl__live');
+        const DUR    = 3400;
+        const SCENES = ['app', 'web', 'ai'];
+        const tabs   = Array.prototype.slice.call(hib.querySelectorAll('[data-go]'));
+        const pills  = Array.prototype.slice.call(document.querySelectorAll('.hib__switch [data-scene]'));
+        let scene = 'app', step = 1, timer = 0, startedAt = 0, remaining = DUR;
+        let inView = false, started = false, raf = 0;
 
-        // each scene is designed at 600px wide; scale it to the stage
-        function fit() { if (stage.clientWidth) bl.style.setProperty('--k', (stage.clientWidth / 600).toFixed(4)); }
-        fit();
-        if ('ResizeObserver' in window) new ResizeObserver(fit).observe(stage);
-        else window.addEventListener('resize', fit);
+        hib.style.setProperty('--dur', DUR + 'ms');
 
-        let step = 1, timer = 0, startedAt = 0, remaining = cfg.dur[1];
-        let active = false, inView = false, hovering = false;
-
-        function show(n, announce) {
-            // re-setting the same step restarts its choreography
-            if (String(n) === bl.dataset.step) { bl.dataset.step = '0'; void bl.offsetWidth; }
-            step = n;
-            bl.dataset.step = n;
-            bl.style.setProperty('--dur', cfg.dur[n] + 'ms');
-            remaining = cfg.dur[n];
-
-            tabs.forEach(function(tab, i) {
-                const k = i + 1;
-                tab.setAttribute('aria-selected', k === n ? 'true' : 'false');
-                tab.tabIndex = k === n ? 0 : -1;
-                tab.classList.toggle('is-done', k < n);
-            });
-
-            const bar = tabs[n - 1].querySelector('.bl__bar');
-            bar.style.animation = 'none';
-            void bar.offsetWidth;
-            bar.style.animation = '';
-
-            if (announce) live.textContent = 'Step ' + n + ' of 4: ' + cfg.names[n];
+        // the step-4 counters count up once their card has slid in
+        function countUp() {
+            cancelAnimationFrame(raf);
+            const els = Array.prototype.slice.call(hib.querySelectorAll('.hib__card[data-key="' + scene + '-4"] .hib__count'));
+            if (!els.length) return;
+            const fmt = function(n) { return n.toLocaleString('en-US'); };
+            if (reduceMotion) { els.forEach(function(el) { el.textContent = fmt(Number(el.dataset.to)); }); return; }
+            const t0 = performance.now() + 1000;
+            (function tick(now) {
+                const p = Math.min(1, Math.max(0, (now - t0) / 1500)), e = 1 - Math.pow(1 - p, 3);
+                els.forEach(function(el) { el.textContent = fmt(Math.round(Number(el.dataset.to) * e)); });
+                if (p < 1) raf = requestAnimationFrame(tick);
+            })(performance.now());
         }
 
-        function canRun() { return active && inView && !hovering && !document.hidden && !reduceMotion; }
+        function restartAnimations() {
+            hib.classList.add('is-reset');
+            void hib.offsetWidth;
+            hib.classList.remove('is-reset');
+        }
+
+        function show(s, n) {
+            if (s === scene && n === step) restartAnimations();
+            scene = s;
+            step = n;
+            remaining = DUR;
+            hib.dataset.scene = s;
+            hib.dataset.step = String(n);
+            hib.dataset.key = s + '-' + n;
+            tabs.forEach(function(t, i) {
+                if (i + 1 === n) t.setAttribute('aria-current', 'step');
+                else t.removeAttribute('aria-current');
+            });
+            pills.forEach(function(p) { p.setAttribute('aria-pressed', p.dataset.scene === s ? 'true' : 'false'); });
+            if (n === 4) countUp();
+        }
+
+        function canRun() { return inView && !document.hidden && !reduceMotion; }
 
         function run() {
-            clearTimeout(timer);
-            if (!canRun()) { pause(); return; }
-            bl.classList.remove('is-paused');
+            if (timer) return;
+            if (!canRun()) { hib.classList.add('is-paused'); return; }
+            hib.classList.remove('is-paused');
             startedAt = performance.now();
             timer = setTimeout(function() {
-                if (step === 4 && onCycle && onCycle()) return;   // handed over to the other scene
-                show(step % 4 + 1, false);
+                timer = 0;
+                if (step < 4) show(scene, step + 1);
+                else show(SCENES[(SCENES.indexOf(scene) + 1) % SCENES.length], 1);
                 run();
             }, remaining);
         }
@@ -458,107 +459,53 @@
                 timer = 0;
                 remaining = Math.max(200, remaining - (performance.now() - startedAt));
             }
-            bl.classList.add('is-paused');
+            hib.classList.add('is-paused');
+        }
+
+        function jump(s, n) {
+            clearTimeout(timer);
+            timer = 0;
+            show(s, n);
+            run();
         }
 
         tabs.forEach(function(tab, i) {
-            tab.addEventListener('click', function() { show(i + 1, true); run(); });
+            tab.addEventListener('click', function() { jump(scene, i + 1); });
             tab.addEventListener('keydown', function(e) {
-                const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                const dir = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1
+                          : (e.key === 'ArrowUp' || e.key === 'ArrowLeft') ? -1 : 0;
                 if (!dir) return;
                 e.preventDefault();
                 const next = (i + dir + 4) % 4;
                 tabs[next].focus();
-                show(next + 1, true);
-                run();
+                jump(scene, next + 1);
             });
         });
 
-        if (window.matchMedia('(hover: hover)').matches) {
-            stage.addEventListener('pointerenter', function() { hovering = true; pause(); });
-            stage.addEventListener('pointerleave', function() {
-                hovering = false;
-                bl.style.setProperty('--rx', '0deg');
-                bl.style.setProperty('--ry', '0deg');
-                run();
-            });
-            stage.addEventListener('pointermove', function(e) {
-                const r = stage.getBoundingClientRect();
-                bl.style.setProperty('--rx', (-((e.clientY - r.top) / r.height - .5) * 5).toFixed(2) + 'deg');
-                bl.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 6).toFixed(2) + 'deg');
-            });
-        }
+        pills.forEach(function(p) {
+            p.addEventListener('click', function() { jump(p.dataset.scene, 1); });
+        });
 
-        if (reduceMotion) bl.classList.add('is-static');
-        show(reduceMotion ? 4 : 1, false);
+        if (reduceMotion) hib.classList.add('is-static');
+        show('app', 1);
         pause();
 
-        return {
-            start: function() { active = true; fit(); show(reduceMotion ? 4 : 1, false); run(); },
-            stop : function() { active = false; pause(); },
-            view : function(v) { inView = v; v ? run() : pause(); },
-            resume: run,
-            pause: pause,
-        };
-    }
-
-    const ssBuildLoop = function() {
-
-        const wrap = document.querySelector('.bls');
-        if (!wrap) return;
-
-        const btns  = Array.prototype.slice.call(wrap.querySelectorAll('.bls__switch [data-scene]'));
-        const loops = {};
-        let current = 'mobile';
-
-        function select(name, focus) {
-            if (loops[current]) loops[current].stop();
-            current = name;
-            btns.forEach(function(b) {
-                const on = b.dataset.scene === name;
-                b.setAttribute('aria-selected', on ? 'true' : 'false');
-                b.tabIndex = on ? 0 : -1;
-                if (on && focus) b.focus();
-            });
-            wrap.querySelectorAll('.bl[data-scene-id]').forEach(function(el) { el.hidden = el.dataset.sceneId !== name; });
-            loops[name].start();
-        }
-
-        wrap.querySelectorAll('.bl[data-scene-id]').forEach(function(el) {
-            const id = el.dataset.sceneId;
-            loops[id] = makeLoop(el, SCENES[id], function() {
-                // after a full loop, play the other scene
-                const order = ['mobile', 'site', 'web'];
-                select(order[(order.indexOf(id) + 1) % order.length], false);
-                return true;
-            });
-        });
-
-        btns.forEach(function(b, i) {
-            b.addEventListener('click', function() { select(b.dataset.scene, false); });
-            b.addEventListener('keydown', function(e) {
-                const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-                if (!dir) return;
-                e.preventDefault();
-                select(btns[(i + dir + btns.length) % btns.length].dataset.scene, true);
-            });
-        });
-
-        // only animate while the section is on screen
-        let inView = !('IntersectionObserver' in window);
-        if (!inView) {
+        if ('IntersectionObserver' in window) {
             new IntersectionObserver(function(entries) {
                 inView = entries[0].isIntersecting;
-                Object.keys(loops).forEach(function(k) { loops[k].view(inView); });
-            }, { threshold: 0.3 }).observe(wrap);
+                if (inView && !started) { started = true; show(scene, 1); }   // first look: start fresh
+                if (inView) run(); else pause();
+            }, { threshold: 0.3 }).observe(hib);
+        } else {
+            inView = true;
+            run();
         }
-        document.addEventListener('visibilitychange', function() { loops[current][document.hidden ? 'pause' : 'resume'](); });
 
-        Object.keys(loops).forEach(function(k) { loops[k].view(inView); });
-        select('mobile', false);
+        document.addEventListener('visibilitychange', function() {
+            if (document.hidden) pause(); else run();
+        });
 
-    }; // end ssBuildLoop
-
+    }; // end ssHowIBuild
 
    /* Copy email / phone
     * -------------------------------------------------- */
@@ -609,6 +556,47 @@
     }; // end ssCopy
 
 
+   /* About portrait: cycle the outfit / background variants
+    * mouse: while the pointer is over the portrait, back to the original on leave
+    * touch: continuously while the portrait is on screen
+    * -------------------------------------------------- */
+    const ssPortraitCycle = function() {
+
+        const fig = document.querySelector('[data-portrait-cycle]');
+        if (!fig || reduceMotion) return;
+        const frames = fig.querySelectorAll('.about-portrait__frame');
+        if (!frames.length) return;
+
+        const STEP = 400;   // ms per look; kept under 3 changes a second (flash safety)
+        let i = 0, timer = null;
+
+        const show = function(k) {
+            frames.forEach(function(f, n) { f.classList.toggle('is-active', n === k - 1); });
+        };
+        const start = function() {
+            if (timer) return;
+            frames.forEach(function(f) { f.loading = 'eager'; });
+            timer = setInterval(function() { i = (i + 1) % (frames.length + 1); show(i); }, STEP);
+        };
+        const stop = function(reset) {
+            clearInterval(timer); timer = null;
+            if (reset) { i = 0; show(0); }
+        };
+
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+            fig.addEventListener('mouseenter', start);
+            fig.addEventListener('mouseleave', function() { stop(true); });
+        } else if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(entries) {
+                entries.forEach(function(e) { if (e.isIntersecting) start(); else stop(false); });
+            }, { threshold: .2 }).observe(fig);
+        } else {
+            start();
+        }
+
+    }; // end ssPortraitCycle
+
+
    /* Footer year
     * -------------------------------------------------- */
     const ssYear = function() {
@@ -628,7 +616,8 @@
         ssMarquee();
         ssYear();
         ssCopy();
-        ssBuildLoop();
+        ssHowIBuild();
+        ssPortraitCycle();
     })();
 
 })();

@@ -228,10 +228,21 @@ const PROJECTS = {
         link: ['https://auralionlabs.com/', 'auralionlabs.com'],
     },
     m35web: {
-        card: 7, name: 'Mirchi35 Website',
+        name: 'Mirchi35 Website',
         keys: ['mirchi35 website', 'mirchi website', 'mirchi35com', 'company website', 'mirchi35 site'],
         html: `The <b>Mirchi35 website</b> is the marketing site for the platform. Sumanth worked on it as a frontend developer: UI implementation, the responsive build, optimization and testing.<span class="cb-tech">Next.js · TypeScript · Tailwind CSS · Motion</span>`,
         link: ['https://mirchi35.com/', 'mirchi35.com'],
+    },
+    livesafe: {
+        card: 7, name: 'LiveSAFE',
+        keys: ['livesafe', 'live safe', 'livesafein', 'emr', 'emr audit', 'radiation', 'ai video', 'ai videos', 'ai film', 'ai films', 'video editing', 'video edit', 'animated video', 'demo video'],
+        html: `<b>LiveSAFE</b> runs wireless EMR audits, management and verification for homes, workplaces and buildings. As a <b>freelancer</b>, Sumanth did the full <b>UI/UX design and frontend</b> of livesafe.in in Next.js: the marketing site, campaign landing pages with a call-back form, lead flows and the admin CMS.<br><br>He also generated the brand's <b>AI film series</b> (for architects, schools, facilities teams and parents), and now takes on AI video editing, animated videos and product demo edits.<span class="cb-tech">Next.js · React · Tailwind CSS · GSAP · Lenis · AI video</span>`,
+        link: ['https://livesafe.in/', 'livesafe.in'],
+    },
+    nakulx: {
+        name: 'Nakul X',
+        keys: ['nakul', 'nakulx', 'nakul x', 'knucklex', 'knuckle x', 'translation', 'translate', 'calling app', 'bhashini', 'flutter'],
+        html: `<b>Nakul X</b> is a 1:1 messaging and calling app Sumanth is building at <b>Mirchi35</b>. It translates voice in real time between Indian languages (via Bhashini), and an AI calling agent can answer calls for you. He owns the <b>Flutter frontend, UI/UX and API integration</b>. It's in development, Android first.<span class="cb-tech">Flutter · Riverpod · go_router · LiveKit · Bhashini</span>`,
     },
     wren: {
         card: 8, name: 'Wren',
@@ -321,7 +332,7 @@ const INTENTS = [
                         <li><b>Auralion Labs</b>: his product studio's website</li>
             <li><b>Wren</b>: agentic healthcare assistant (hackathon)</li>
             <li><b>Scavenge</b>: real-world scavenger hunts</li>
-            <li><b>Mirchi35 Website</b></li></ul>Plus Vakya, Oryx AI, Code Stack, image-π, Salary Split and a terminal-style portfolio. Ask about any of them!`,
+            <li><b>LiveSAFE</b>: website design, frontend and AI films (freelance)</li></ul>Plus the Mirchi35 website, Vakya, Oryx AI, Code Stack, image-π, Salary Split and a terminal-style portfolio. Ask about any of them!`,
         actions: [{ label: 'See all work', scroll: '#works' }],
         chips: ['Mirchi35 Studio', 'eMenu', 'Wren', 'Scavenge'],
     },
@@ -365,8 +376,10 @@ const INTENTS = [
         answer: () => `AI is where he spends a lot of his time lately: <b>agentic workflows</b>, AI-powered features, and using AI to prototype fast.<ul class="cb-list">
             <li><b>Wren</b>: agentic healthcare assistant built at a hackathon (Gemini + Google ADK)</li>
             <li><b>Oryx AI</b>: datasets and evaluation tools for LLMs</li>
+            <li><b>AI video</b>: the LiveSAFE AI film series, plus AI video edits, animated videos and demo edits</li>
+            <li><b>Nakul X</b>: real-time translated calls with an AI calling agent (in development)</li>
             <li>He's studying a <b>BCA in AI & Machine Learning</b>, and holds DeepLearning.AI certificates</li></ul>`,
-        chips: ['Wren', 'Oryx AI', 'Education'],
+        chips: ['Wren', 'LiveSAFE', 'Nakul X'],
     },
     {
         id: 'design',
@@ -379,7 +392,7 @@ const INTENTS = [
         keys: ['experience', 'work experience', 'work history', 'career', 'job', 'jobs', 'companies', 'worked', 'employment', 'resume history', 'how many years', 'years', 'previous'],
         answer: () => `<ul class="cb-list">
             <li><b>Mirchi35</b>: Associate MERN Stack Developer & Test Engineer · Nov 2025 – now</li>
-            <li><b>Freelance</b>: full-stack developer & UI/UX designer · part-time, now</li>
+            <li><b>Freelance</b>: full-stack developer, UI/UX designer & AI video creator (LiveSAFE, GT-Five, Vakya) · part-time, now</li>
             <li><b>eMenu</b> (founder) & <b>Auralion Labs</b> (co-founder) · now</li>
             <li><b>Ants Applied DataScience</b>: Frontend Programmer (MEAN) · Nov 2023 – Feb 2025</li>
             <li><b>Ants Applied DataScience</b>: Assistant Software Programmer (intern) · Mar – Oct 2023</li></ul>`,
@@ -389,8 +402,8 @@ const INTENTS = [
     {
         id: 'mirchi35',
         keys: ['mirchi35', 'mirchi', 'mirchi 35', 'current job', 'current role', 'current company', 'where does he work', 'working now', 'day job'],
-        answer: () => `He's an <b>Associate MERN Stack Developer & Test Engineer at Mirchi35</b> (since Nov 2025), India's live local-discovery platform. There he shipped <b>Mirchi35 Studio</b> and <b>Community Connect</b> to Google Play, owning UI/UX, the React Native frontend, API integration, testing and launch, and worked on the <b>Mirchi35 website</b>.`,
-        chips: ['Mirchi35 Studio', 'Community Connect', 'Mirchi35 Website'],
+        answer: () => `He's an <b>Associate MERN Stack Developer & Test Engineer at Mirchi35</b> (since Nov 2025), India's live local-discovery platform. There he shipped <b>Mirchi35 Studio</b> and <b>Community Connect</b> to Google Play, owning UI/UX, the React Native frontend, API integration, testing and launch, and worked on the <b>Mirchi35 website</b>. He's now building <b>Nakul X</b>, a Flutter calling and messaging app with real-time translation between Indian languages.`,
+        chips: ['Nakul X', 'Mirchi35 Studio', 'Community Connect'],
     },
     {
         id: 'ants',
