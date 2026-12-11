@@ -666,6 +666,44 @@
     };
 
 
+   /* Footer: local time in Mangalore, and a light that
+    * follows the pointer across the wordmark
+    * -------------------------------------------------- */
+    const ssFooter = function() {
+        const clock = document.querySelector('[data-local-time]');
+        if (clock) {
+            let fmt = null;
+            try {
+                fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
+            } catch (e) { /* very old browsers keep the placeholder */ }
+            const tick = function() {
+                if (!fmt) return;
+                const now = new Date();
+                clock.textContent = fmt.format(now);
+                clock.setAttribute('datetime', now.toISOString());
+            };
+            tick();
+            setInterval(tick, 20000);
+        }
+
+        const mark = document.querySelector('[data-ft-mark]');
+        if (!mark || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+        let raf = 0, x = 0, y = 0;
+        mark.addEventListener('pointermove', function(e) {
+            const r = mark.getBoundingClientRect();
+            x = e.clientX - r.left; y = e.clientY - r.top;
+            if (raf) return;
+            raf = requestAnimationFrame(function() {
+                raf = 0;
+                mark.style.setProperty('--mx', x + 'px');
+                mark.style.setProperty('--my', y + 'px');
+            });
+        });
+        mark.addEventListener('pointerenter', function() { mark.classList.add('is-lit'); });
+        mark.addEventListener('pointerleave', function() { mark.classList.remove('is-lit'); });
+    };
+
+
    /* Initialize
     * -------------------------------------------------- */
     (function ssInit() {
@@ -675,6 +713,7 @@
         ssModal();
         ssMarquee();
         ssYear();
+        ssFooter();
         ssCopy();
         ssHowIBuild();
         ssPortraitCycle();
